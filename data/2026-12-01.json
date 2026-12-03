@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "day": "martedì",
+  "dateLabel": "Martedì 1 dicembre 2026",
+  "updated": "ore 05:56",
+  "roman": "Martedì della prima settimana di Avvento. Feria. Colore liturgico viola.",
+  "franciscan": "Non verificata.",
+  "items": [
+    {
+      "section": "In primo piano",
+      "title": "Garlasco, richiesta la revisione della condanna di Stasi",
+      "summary": "La Procura generale di Milano ha depositato una richiesta di revisione della condanna di Alberto Stasi per l'omicidio di Chiara Poggi. Anche la difesa ha presentato una propria istanza. La Corte d'Appello di Brescia dovrà pronunciarsi sull'ammissibilità delle richieste. La condanna non è stata annullata.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Bilancio comunale, risorse per scuola e sociale",
+      "summary": "Il Comune di Bergamo ha presentato lo schema di bilancio 2027–2029. Secondo L’Eco di Bergamo, la proposta prevede oltre quaranta milioni di euro per scuola e sociale, senza aumenti delle imposte comunali. Il Comune punta all’approvazione entro fine dicembre.",
+      "source": "L'Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/bergamo-il-bilancio-oltre-40-milioni-per-sociale-e-scuola-tasse-invariate-o_4005544_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Rinnovato il Consiglio provinciale",
+      "summary": "Il centrodestra mantiene nove seggi sui sedici disponibili nel Consiglio provinciale di Bergamo. Il centrosinistra conserva sette consiglieri. La consultazione ha coinvolto gli amministratori locali.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/11/30/provincia-il-centrodestra-mantiene-la-maggioranza-9-consiglieri-su-16/941282/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Monte Pora, attesi i collaudi della seggiovia",
+      "summary": "La nuova seggiovia del Monte Pora, realizzata con un investimento superiore a cinque milioni di euro, attende il completamento dei collaudi. L'apertura durante il periodo natalizio non è ancora garantita.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/11/30/monte-pora-la-nuova-seggiovia-da-oltre-5-milioni-aspetta-i-collaudi-se-chiusa-a-natale-sarebbe-danno-gigantesco/941206/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Energia elettrica, da dicembre cambia la procedura di passaggio al nuovo fornitore",
+      "summary": "Dal primo dicembre la fase tecnica del cambio di fornitore si può completare in un giorno lavorativo per le utenze domestiche senza morosità. Il limite di ventiquattro ore riguarda la registrazione tecnica, non l’intera procedura, che può richiedere fino a tre settimane.",
+      "source": "Autorità di regolazione per energia, reti e ambiente",
+      "url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/58-26"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Spagna, Sánchez lascia la guida socialista",
+      "summary": "Pedro Sánchez lascia la segreteria del Partito socialista spagnolo e il proprio incarico parlamentare. Il Partito popolare e Vox si preparano alla nuova fase politica successiva alle elezioni.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_edbba88b-4d20-46e8-ae72-0d950cf10deb.html"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Canada, segnalato un attacco informatico con intelligenza artificiale",
+      "summary": "Il Canada riferisce di essere stato vittima di un attacco informatico condotto con l'impiego dell'intelligenza artificiale. La notizia è stata diffusa nelle prime ore della mattina. I dettagli tecnici non sono stati verificati indipendentemente.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_f217c1e7-5f3d-41fc-b665-4a086488b554.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Curno, mezzo milione di piante autoctone",
+      "summary": "Il vivaio forestale di Curno rappresenta una realtà particolare nel panorama lombardo. Ospita circa mezzo milione di piante appartenenti a specie autoctone, contribuendo alla conservazione della biodiversità vegetale.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/11/30/il-vivaio-forestale-di-curno-unico-in-lombardia-dove-crescono-mezzo-milione-di-piante-autoctone/940032/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Treccani sceglie la parola coraggio",
+      "summary": "Treccani ha individuato nella parola coraggio il termine rappresentativo del duemilaventisei.",
+      "source": "Treccani",
+      "url": "https://www.treccani.it/magazine/atlante/notizie/treccani-e-coraggio-la-parola-per-l-anno-2026.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta, vittoria contro il Lecce",
+      "summary": "L'Atalanta conquista tre punti nella tredicesima giornata di Serie A, superando il Lecce per due a uno. Le reti bergamasche sono state realizzate da Elmas e Krstovic. La squadra raggiunge quota diciotto punti.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/11/30/match-report-tabellino-gol-lecce-atalanta-giornata-13-serie-a-2026-27/941334/"
+    }
+  ]
+}
