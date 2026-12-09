@@ -2,16 +2,107 @@
   "date": "2026-12-09",
   "day": "mercoledì",
   "dateLabel": "Mercoledì 9 dicembre 2026",
-  "updated": "ore 05:57",
-  "roman": "Da verificare.",
-  "franciscan": "Da verificare.",
+  "updated": "aggiornata alle 10:19",
+  "roman": "Mercoledì della seconda settimana di Avvento. San Giovanni Diego Cuauhtlatoatzin, memoria facoltativa. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Memoria francescana non verificata per questa data.",
   "items": [
+    {
+      "section": "In primo piano",
+      "title": "Italia e Stati Uniti firmano per un modulo abitativo lunare",
+      "summary": "L’Agenzia spaziale italiana e la NASA hanno definito i rispettivi compiti nello sviluppo e nelle operazioni del modulo. L’intesa riguarda un’abitazione destinata alle future missioni sulla Luna.",
+      "source": "Agenzia spaziale italiana",
+      "url": "https://www.asi.it/2026/12/spazio-italia-e-usa-firmano-accordo-di-sviluppo-e-utilizzo-della-prima-casa-delluomo-sulla-luna/"
+    },
     {
       "section": "Bergamo città",
       "title": "Quaranta nuove telecamere per la polizia locale",
       "summary": "Il Comune di Bergamo acquista quaranta telecamere indossabili, che si aggiungono alle sei già disponibili. La spesa di quasi novantamila euro comprende accessori e licenze biennali per la gestione protetta delle registrazioni. L'impiego operativo dovrà essere disciplinato attraverso un accordo con i sindacati.",
       "source": "BergamoNews",
       "url": "https://www.bergamonews.it/2026/12/08/il-comune-di-bergamo-acquista-40-nuove-bodycam-per-gli-agenti-della-polizia-locale/943181/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "L’illustrazione della Corsarola sposta il Duomo",
+      "summary": "BergamoNews ha confrontato con i luoghi reali un’immagine generata con intelligenza artificiale e pubblicata sul sito del Comune per annunciare i lavori. Nell’illustrazione il Duomo e altri elementi del centro storico risultano in posizione diversa da quella reale.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/08/lintelligenza-artificiale-ridisegna-citta-alta-sul-sito-del-comune-il-duomo-finisce-fuori-posto/943220/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "San Giovanni Bianco, trovato un uomo senza vita nel Brembo",
+      "summary": "Aggiornamento del mattino. Il corpo è stato individuato martedì da un passante. Al recupero hanno partecipato i vigili del fuoco di Zogno e di Bergamo.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/san-giovanni-bianco-piange-loris-gervasoni-trovato-morto-nel-brembo-un-ragazzo-a-modo-ce-solo-grande-dolore/943200/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Manovra, depositate cinquantatré proposte di modifica",
+      "summary": "Tra i subemendamenti della maggioranza ci sono proposte sulle garanzie per le piccole e medie imprese e sulla sanità integrativa per i dipendenti pubblici. Si tratta di testi depositati, non di norme già approvate.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/08/manovra-depositati-53-subemendamenti-maggioranza-su-pmi-e-sanita-dipendenti-pubblici_d5a490e6-f583-43c7-9a27-090f67e9be1b.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Regno Unito, nuovi limiti per gli account social sotto i sedici anni",
+      "summary": "Dal ventisei maggio del duemilaventisette, secondo la guida del governo, le piattaforme interessate dovranno verificare l’età degli utenti. La responsabilità di applicare le regole spetterà ai servizi, non alle scuole.",
+      "source": "Governo britannico",
+      "url": "https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Bruxelles applica le regole sui mercati digitali a due servizi cloud",
+      "summary": "La Commissione europea ha designato Amazon Web Services e Microsoft Azure come primi servizi cloud soggetti agli obblighi previsti per i grandi intermediari digitali. Le due aziende hanno sei mesi per adeguarsi.",
+      "source": "Commissione europea",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2704/IP_26_2704_EN.pdf#page=1"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Lavori sulle barriere, chiusure notturne sull’autostrada A4",
+      "summary": "I lavori sono previsti dalle ventidue di mercoledì alle cinque di giovedì. I provvedimenti riguardano le stazioni di Dalmine, Bergamo e Grumello. Nell’articolo sono elencati i singoli tratti e le indicazioni per gli automobilisti.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/06/a4-una-notte-di-chiusure-tra-dalmine-bergamo-e-grumello-lavori-sulle-barriere-di-sicurezza/942757/"
+    },
+    {
+      "section": "Lombardia",
+      "title": "In Bergamasca sole e minime basse",
+      "summary": "Aggiornamento del mattino. Secondo il Centro Meteo Lombardo, l’alta pressione favorisce tempo stabile. Le correnti settentrionali mantengono basse le temperature, soprattutto nelle ore più fredde.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/lanticiclone-tiene-lontano-il-maltempo-sole-e-temperature-sotto-lo-zero/943298/"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Un rapporto sulle scelte dei giovani qualificati",
+      "summary": "Il Consiglio nazionale dell’economia e del lavoro ha in programma alle undici la presentazione del secondo rapporto sull’attrattività dell’Italia per i giovani dei Paesi avanzati. Lo studio esamina le partenze e le condizioni che possono favorire il rientro.",
+      "source": "Consiglio nazionale dell’economia e del lavoro",
+      "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/news/detail/2026/12/07/il-9-dicembre-al-cnel-la-seconda-edizione-del-rapporto--l-attrattivit%C3%A0-dell-italia-per-i-giovani-dei-paesi-avanzati"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Meta porta in Italia l’assistente Muse",
+      "summary": "Il servizio, riservato ai maggiorenni, può gestire alcune attività quotidiane, come aggiornare un calendario. L’utente sceglie quali applicazioni collegare e quali permessi concedere.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Bergamo e in provincia, una serata fra cinema e incontri",
+      "summary": "Aggiornamento del mattino. In programma l’incontro Noesis con Giuliano Boccali al liceo Mascheroni, il festival del cinema spagnolo e latinoamericano al Conca Verde e il cineforum della Valgandino.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/cineforum-noesis-pattini-e-ruota-cosa-fare-stasera-a-bergamo-e-provincia/938360/"
+    },
+    {
+      "section": "Sport",
+      "title": "Champions League, vince il Napoli e pareggia la Roma",
+      "summary": "Il Napoli ha battuto due a uno il Club Brugge. Nella stessa serata la Roma ha pareggiato senza reti e lo Slavia Praga ha vinto cinque a tre sul campo del Bayern Monaco.",
+      "source": "UEFA",
+      "url": "https://it.uefa.com/uefachampionsleague/news/02ac-2242b51a8dd9-e849dddc611d-1000--riepilogo-champions-league-il-napoli-vince-e-respira-pari-p/"
+    },
+    {
+      "section": "Sport",
+      "title": "La quarta maglia dell’Atalanta è dedicata a Città Alta",
+      "summary": "La divisa si ispira a Piazza Vecchia e alla Cappella Colleoni. È previsto il debutto nella partita contro il Napoli del venti dicembre, seguito da un’asta benefica per Amici della Pediatria.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/atalanta-napoli-la-partita-di-natale-2026"
     }
   ]
 }
