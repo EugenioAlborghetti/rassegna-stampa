@@ -2,16 +2,44 @@
   "date": "2026-12-10",
   "day": "giovedì",
   "dateLabel": "Giovedì 10 dicembre 2026",
-  "updated": "ore 05:55",
-  "roman": "Da verificare.",
-  "franciscan": "Da verificare.",
+  "updated": "ore 05:56",
+  "roman": "Giovedì della seconda settimana di Avvento, colore liturgico viola. Memoria facoltativa della Beata Vergine Maria di Loreto. Fonte: Conferenza episcopale italiana.",
+  "franciscan": "Memoria francescana non verificata.",
   "items": [
+    {
+      "section": "In primo piano",
+      "title": "La banca centrale statunitense aumenta i tassi",
+      "summary": "Il nove dicembre la Federal Reserve ha deciso all’unanimità un aumento di un quarto di punto percentuale, portando i tassi tra il quattro e il quattro virgola venticinque per cento. Il presidente Kevin Warsh ha richiamato la necessità di contenere l’inflazione. Donald Trump ha criticato la decisione, sostenendo invece la necessità di ridurre il costo del denaro.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
+    },
     {
       "section": "Bergamo città",
       "title": "Riapre il parco di Sant’Agostino con nuove opere di drenaggio",
       "summary": "Il nove dicembre il Comune di Bergamo ha presentato la riqualificazione del parco di Sant’Agostino, costata ottocentotrentamila euro. Sono stati rinnovati i percorsi, il campo da basket e l’illuminazione. Una vasca sotterranea da circa duecento metri cubi contribuisce alla gestione delle acque piovane e alla protezione delle Mura.",
       "source": "BergamoNews",
       "url": "https://www.bergamonews.it/2026/12/09/santagostino-il-nuovo-parco-nasconde-le-opere-sotterranee-contro-gli-allagamenti-lestivo-trasloca-nel-baluardo-sud/943338/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Aumentano le denunce di infortunio sul lavoro",
+      "summary": "Nei primi dieci mesi del duemilaventisei sono state registrate undicimilaottantadue denunce di infortunio in provincia di Bergamo, il cinque virgola cinque per cento in più rispetto allo stesso periodo precedente. Le denunce con esito mortale sono ventuno, contro venti. La Confederazione generale italiana del lavoro chiede maggiori investimenti nella prevenzione.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/infortuni-sul-lavoro-a-bergamo-oltre-11mila-denunce-nei-primi-dieci-mesi-del-2026-salgono-a-21-i-casi-mortali/943479/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Potenziati i controlli per le festività natalizie",
+      "summary": "Il prefetto Luca Rotondi ha riunito il Comitato provinciale per l’ordine e la sicurezza pubblica. Il piano prevede rinforzi e maggiori controlli nelle zone commerciali e nei luoghi delle manifestazioni natalizie, oltre alla prevenzione dei furti nelle abitazioni della provincia.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/piu-pattuglie-in-centro-e-allerta-furti-in-casa-scatta-il-piano-sicurezza-per-le-feste-a-bergamo/943473/"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Nuovo laboratorio per gli studenti della scuola Fantoni",
+      "summary": "A Bergamo è stato inaugurato Fantoni Lab, uno spazio del centro di formazione professionale dedicato alla progettazione, alla sperimentazione dei materiali e alla realizzazione di prototipi. L’iniziativa ha ricevuto il sostegno della Fondazione della Comunità Bergamasca e mira a rafforzare i rapporti tra formazione e imprese.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/09/design-sperimentazione-e-prototipazione-debutta-fantoni-lab-il-nuovo-spazio-della-scuola-darte/943434/"
     }
   ]
 }
