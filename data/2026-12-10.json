@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "day": "giovedì",
   "dateLabel": "Giovedì 10 dicembre 2026",
-  "updated": "ore 05:56",
+  "updated": "aggiornata alle 10:18",
   "roman": "Giovedì della seconda settimana di Avvento, colore liturgico viola. Memoria facoltativa della Beata Vergine Maria di Loreto. Fonte: Conferenza episcopale italiana.",
   "franciscan": "Memoria francescana non verificata.",
   "items": [
@@ -40,6 +40,41 @@
       "summary": "A Bergamo è stato inaugurato Fantoni Lab, uno spazio del centro di formazione professionale dedicato alla progettazione, alla sperimentazione dei materiali e alla realizzazione di prototipi. L’iniziativa ha ricevuto il sostegno della Fondazione della Comunità Bergamasca e mira a rafforzare i rapporti tra formazione e imprese.",
       "source": "BergamoNews",
       "url": "https://www.bergamonews.it/2026/12/09/design-sperimentazione-e-prototipazione-debutta-fantoni-lab-il-nuovo-spazio-della-scuola-darte/943434/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Danni al centro di raccolta rifiuti di Seriate",
+      "summary": "Al centro comunale sono stati versati oli e vernici sul pavimento. Sono in corso verifiche sulle immagini delle telecamere per ricostruire l’accaduto.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/hinterland/seriate-vandali-in-azione-al-centro-di-raccolta-rifiuti-o_4011723_11/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Bergamo acquisisce un manoscritto annotato da Donizetti",
+      "summary": "Il Comune ha acquisito il manoscritto del librettista Felice Romani per L’elisir d’amore, con appunti di Gaetano Donizetti. La presentazione è prevista per il tredici dicembre.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/lombardia/notizie/2026/12/09/comune-di-bergamo-acquista-un-manoscritto-con-appunti-autografi-di-gaetano-donizetti_f6d0f2b3-83a1-41be-b98e-050569ec71b8.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Conference League, l’Atalanta gioca a Riga",
+      "summary": "Ventidue convocati per la quinta giornata della fase campionato. La partita è in programma alle diciotto e quarantacinque, ora italiana.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/i-convocati-per-riga-atalanta-uecl-2026-27-league-phase-md5"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Le ricerche di personale dei Centri per l’impiego bergamaschi",
+      "summary": "Il nove dicembre L’Eco di Bergamo riportava centoventiquattro offerte attive presso i centri provinciali, comprese ricerche in ambito amministrativo e contabile. Le singole disponibilità possono cambiare.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/economia/lavoro-124-offerte-attive-nei-centri-per-limpiego-della-bergamasca-o_4011776_11/"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Manovra, il condono resta al centro della trattativa",
+      "summary": "Il nove dicembre la maggioranza era ancora al lavoro sulle proposte di modifica. Il termine previsto per il deposito degli emendamenti del Governo e dei relatori in commissione Bilancio alla Camera è il dieci dicembre.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html"
     }
   ]
 }
