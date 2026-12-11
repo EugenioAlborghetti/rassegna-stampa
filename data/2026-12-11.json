@@ -2,9 +2,9 @@
   "date": "2026-12-11",
   "day": "venerdì",
   "dateLabel": "Venerdì 11 dicembre 2026",
-  "updated": "ore 06:03",
-  "roman": "Da verificare.",
-  "franciscan": "Da verificare.",
+  "updated": "aggiornata alle 10:15",
+  "roman": "Venerdì della seconda settimana di Avvento. San Damaso primo, papa, memoria facoltativa. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Nel martirologio: beato Arturo Bell, sacerdote dei Frati Minori e martire. Non verificata una memoria nel calendario proprio francescano.",
   "items": [
     {
       "section": "In primo piano",
@@ -12,6 +12,62 @@
       "summary": "Il dieci dicembre la presidente del Consiglio Giorgia Meloni ha illustrato in Parlamento le riserve italiane sulla proposta di bilancio pluriennale europeo. Il governo chiede risorse adeguate per agricoltura e coesione e accoglie favorevolmente il rinvio del negoziato a gennaio. L’accordo non è ancora raggiunto.",
       "source": "ANSA",
       "url": "https://videoembed.ansa.it/sito/notizie/politica/2026/12/10/la-premier-boccia-il-bilancio-ue-con-il-rinvio-piu-tempo-per-trattare_d7c3cb34-75b1-4ced-b560-0b281441ebea.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Tram T2, proseguono i collaudi",
+      "summary": "Sulla linea Bergamo–Villa d’Almè continuano i test sui convogli e sull’infrastruttura. La società Tramvie Elettriche Bergamasche stima un calo graduale del traffico verso Bergamo, fino al dieci per cento. L’avvio è previsto a febbraio, ma la data non è confermata.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/bergamo-citta/tram-t2-obiettivo-10-in-meno-di-traffico-verso-bergamo-o_4012413_11/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Brembo avvia la produzione dei dischi Greentell per BMW",
+      "summary": "BMW Group adotterà su alcuni modelli i dischi con rivestimento a doppio strato senza nichel. La tecnologia è già in produzione per altri costruttori.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/economia/dischi-green-firmati-brembo-produzione-avviata-per-bmw-o_4012429_11/"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Tariffe delle reti elettriche, definita la posizione del Consiglio",
+      "summary": "I governi hanno concordato una posizione negoziale per rendere più trasparenti gli oneri di rete. Il testo non è definitivo e dovrà essere discusso con il Parlamento europeo.",
+      "source": "Consiglio dell’Unione europea",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "BepiColombo, due sonde in orbita attorno a Mercurio",
+      "summary": "Dopo la separazione dei due veicoli, la missione europea e giapponese è la prima ad avere contemporaneamente due sonde in orbita attorno al pianeta. I due strumenti studieranno aspetti diversi di Mercurio e del suo ambiente.",
+      "source": "Agenzia spaziale europea",
+      "url": "https://www.esa.int/it/articoli/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Ricerca europea, seicentosettantatré milioni per trecentonove progetti",
+      "summary": "Il Consiglio europeo della ricerca ha annunciato i vincitori dei finanziamenti per ricercatori a metà carriera. I contributi permettono di sviluppare le proprie idee e rafforzare i gruppi di ricerca.",
+      "source": "Consiglio europeo della ricerca",
+      "url": "https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results"
+    },
+    {
+      "section": "Sport",
+      "title": "L’Atalanta vince sei a uno a Riga",
+      "summary": "Nella quinta giornata della fase campionato di Conference League, l’Atalanta ha vinto allo Skonto Stadium. Sale a dieci punti a una giornata dalla fine della fase campionato.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/sei-gol-al-riga-largo-successo-in-lettonia"
+    },
+    {
+      "section": "Sport",
+      "title": "Challenge Cup, Benetton in casa e Zebre in trasferta",
+      "summary": "Sabato alle diciotto e trenta il Benetton ospita il Lione a Monigo. Domenica alle sedici e quindici le Zebre giocano a Perpignan. La guida di OnRugby indica la trasmissione di entrambe le partite su DAZN e sulla piattaforma della competizione.",
+      "source": "OnRugby",
+      "url": "https://www.onrugby.it/2026/12/10/rugby-in-diretta-la-programmazione-tv-e-streaming-di-venerdi-11-sabato-12-e-domenica-13-dicembre/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Comonte il concerto di Santa Lucia",
+      "summary": "Venerdì alle ventuno, nella chiesa della Sacra Famiglia di Comonte, un trio di oboe, clarinetto e fagotto propone il concerto In Nativitate Domini. L’ingresso è gratuito.",
+      "source": "Comune di Seriate",
+      "url": "https://comune.seriate.bg.it/wp-content/uploads/2026/11/Locandina-Santa-Lucia-2026.pdf#page=1"
     }
   ]
 }
