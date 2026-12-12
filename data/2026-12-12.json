@@ -14,28 +14,28 @@
       "url": "https://www.ansa.it/campania/notizie/2026/12/11/forte-vento-e-mareggiate-domani-e-allerta-in-campania_458cd0ef-623a-4dec-bfc2-499dcaa9fa28.html"
     },
     {
-      "section": "Bergamo e provincia",
+      "section": "Bergamo città",
       "title": "Bergamo Facile, sportelli chiusi per il fermo informatico",
       "summary": "Il fermo nazionale dei sistemi anagrafici è previsto dalle 8 alle 17 di sabato. Bergamo non rilascia certificati e carte d'identità elettroniche durante la sospensione. Chi aveva un appuntamento per la carta sarà ricontattato dal Comune.",
       "source": "BergamoNews",
       "url": "https://www.bergamonews.it/2026/12/10/fermo-informatico-ai-servizi-demografici-di-sabato-angeloni-contro-il-ministero-disservizio-evitabile/943761/"
     },
     {
-      "section": "Seriate",
+      "section": "Provincia di Bergamo",
       "title": "Due appuntamenti per Santa Lucia, tra letteratura e teatro",
       "summary": "Alle 16 il programma comunale propone un tè letterario giapponese con l'associazione Kokoro. Alle 16:30 al Cineteatro Gavazzeni va in scena La notte più lunga dell'anno, spettacolo per bambini dai tre anni.",
       "source": "Comune di Seriate",
       "url": "https://comune.seriate.bg.it/wp-content/uploads/2026/11/Locandina-Santa-Lucia-2026.pdf#page=1"
     },
     {
-      "section": "Italia – Economia e lavoro",
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
       "title": "Produzione industriale in lieve aumento a ottobre",
       "summary": "Secondo l'Istat, la produzione è salita dello 0,2 per cento rispetto a settembre e dell'1,2 per cento rispetto a ottobre 2025, al netto degli effetti di calendario. La media del trimestre agosto-ottobre resta in calo dello 0,1 per cento rispetto ai tre mesi precedenti.",
       "source": "Istat",
       "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/"
     },
     {
-      "section": "Unione europea",
+      "section": "Europa e Unione europea",
       "title": "Accordo per semplificare la cooperazione fiscale nell'Unione europea",
       "summary": "Il Consiglio ha concordato una revisione delle norme sullo scambio di informazioni fra amministrazioni fiscali. Il testo riunisce in un solo atto nove direttive precedenti e punta a ridurre gli obblighi di comunicazione senza indebolire il contrasto alle frodi e all'evasione.",
       "source": "Consiglio dell’Unione europea",
@@ -49,14 +49,14 @@
       "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
     },
     {
-      "section": "Scienza e tecnologia",
+      "section": "Scienza, medicina e salute pubblica",
       "title": "Geminidi, occhi al cielo nella notte tra domenica e lunedì",
       "summary": "Il massimo dello sciame di meteore è previsto nel pomeriggio italiano del 14 dicembre. Per osservarlo, la notte tra il 13 e il 14 offre condizioni favorevoli dove il cielo è sereno e lontano dalle luci: la Luna è una falce crescente.",
       "source": "International Meteor Organization",
       "url": "https://www.imo.net/?p=18631"
     },
     {
-      "section": "Cultura",
+      "section": "Cultura, libri, spettacolo e società",
       "title": "Al Donizetti va in scena Rosencrantz e Guildenstern sono morti",
       "summary": "Il testo di Tom Stoppard rilegge l'Amleto attraverso due personaggi secondari. Al Teatro Donizetti di Bergamo l'allestimento con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli è diretto da Alberto Rizzi.",
       "source": "Teatro Donizetti",
@@ -70,7 +70,7 @@
       "url": "https://www.atalanta.it/news/atalanta-genoa-dirige-pairetto"
     },
     {
-      "section": "Italia – Economia e lavoro",
+      "section": "Mercati e finanza",
       "title": "Regolata in Italia un'obbligazione verde digitale con Pontes",
       "summary": "La Banca d'Italia ha comunicato che il 9 dicembre Cassa Depositi e Prestiti ha emesso un'obbligazione verde in forma tokenizzata. È la prima operazione italiana di questo tipo regolata tramite Pontes, la piattaforma dell'Eurosistema per le attività finanziarie tokenizzate.",
       "source": "Banca d’Italia",
