@@ -2,9 +2,9 @@
   "date": "2026-12-13",
   "day": "domenica",
   "dateLabel": "Domenica 13 dicembre 2026",
-  "updated": "ore 05:55",
-  "roman": "Da verificare.",
-  "franciscan": "Da verificare.",
+  "updated": "ore 10:22",
+  "roman": "Terza domenica di Avvento, detta Gaudete, anno B. Il Martirologio Romano ricorda santa Lucia; la Messa del giorno è quella domenicale.",
+  "franciscan": "Terza domenica di Avvento. Non è stato verificato un proprio francescano per questa data.",
   "items": [
     {
       "section": "Bergamo città",
@@ -12,6 +12,99 @@
       "summary": "La giunta di Bergamo ha approvato le intitolazioni a Ilaria Alpi, Alda Merini ed Elsa Morante per tre nuove traverse di via Giuseppe Ravizza. La scelta valorizza il contributo femminile al giornalismo e alla letteratura. Il provvedimento sarà trasmesso alla Prefettura per la prevista autorizzazione.",
       "source": "BergamoNews",
       "url": "https://www.bergamonews.it/2026/12/12/bergamo-ha-tre-nuove-vie-intitolate-a-ilaria-alpi-alda-merini-ed-elsa-morante/944130/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Capelli tagliati, a Bergamo parte un progetto pilota di recupero",
+      "summary": "La cooperativa Ruah ha avviato con Sustainable Salons Italia un impianto pilota per recuperare e valorizzare i capelli tagliati nei saloni. La Provincia ha autorizzato l’avvio a novembre.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/13/i-capelli-tagliati-diventano-risorsa-per-lambiente-a-bergamo-il-primo-impianto-pilota-in-italia-per-il-loro-recupero/944144/",
+      "publishedDate": "2026-12-13"
+    },
+    {
+      "section": "Lombardia",
+      "title": "Innevamento programmato, quasi 315 mila euro agli impianti bergamaschi",
+      "summary": "La Regione ha assegnato circa 1,4 milioni di euro a 40 gestori di impianti e piste dotati di sistemi per l’innevamento programmato. Quasi 315 mila euro vanno a dieci gestori bergamaschi.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/13/bando-innevamento-dalla-regione-quasi-315mila-euro-per-gli-impianti-bergamaschi/944162/",
+      "publishedDate": "2026-12-13"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "A Seriate la mostra Epigenetica dei corpi infranti",
+      "summary": "Lo spazio espositivo Virgilio Carbonari ospita una mostra fotografica di Pina Inferrera, proposta dall’Associazione Seriatese Arti Visive. Il primo periodo di apertura va dal 13 al 20 dicembre.",
+      "source": "Comune di Seriate",
+      "url": "https://comune.seriate.bg.it/vivere-il-comune/eventi/mostra-epigenetica-dei-corpi-infranti/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Sanremo 2027, annunciati i 25 artisti in gara",
+      "summary": "Tra gli artisti del prossimo Festival tornano i Jalisse. Nel cast entrano anche Primogenito e Santamarea, vincitori a pari merito della finale di Sarà Sanremo.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/sanremo-i-25-big-e-i-titoli-delle-canzoni-in-gara_77adcb53-5bdd-4cf0-8ca6-8e4a18b325b8.html",
+      "publishedDate": "2026-12-12"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Leone XIV incontra il clero italiano in Vaticano",
+      "summary": "All’incontro promosso dalla Conferenza Episcopale Italiana, il Papa ha invitato i sacerdoti a condividere con i laici responsabilità e lavoro pastorale. L’appuntamento si è tenuto a un anno dalla lettera apostolica Una fedeltà che genera futuro.",
+      "source": "Sala Stampa della Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/12/12/1011/01869.html",
+      "publishedDate": "2026-12-12"
+    },
+    {
+      "section": "Sport",
+      "title": "Champions Cup, Varney titolare contro il Connacht",
+      "summary": "Stephen Varney torna mediano di mischia nei Chiefs. Anche Andrea Zambonin e Ross Vintcent sono titolari nella sfida di Sandy Park, in programma alle 14 italiane.",
+      "source": "Exeter Chiefs",
+      "url": "https://www.exeterchiefs.co.uk/news/team-news-internationals-bolster-chiefs-side-for-connacht-clash",
+      "publishedDate": "2026-12-11"
+    },
+    {
+      "section": "Sport",
+      "title": "Rugby Bergamo ospita il CUS Genova",
+      "summary": "La partita di Serie B è in programma oggi alle 14:30 al campo Sghirlanzoni di Bergamo.",
+      "source": "Settimana Sport",
+      "url": "https://www.settimanasport.com/2026/12/11/leggi-notizia/argomenti/rugby-2/articolo/rugby-il-programma-del-fine-settimana-12-13-dicembre.html",
+      "publishedDate": "2026-12-11"
+    },
+    {
+      "section": "Sport",
+      "title": "Sofia Goggia terza nella seconda discesa di Beaver Creek",
+      "summary": "La bergamasca sale sul podio nella seconda discesa libera del fine settimana di Coppa del Mondo. L’austriaca Cornelia Hütter vince di nuovo dopo il successo nella prima gara.",
+      "source": "Federazione Italiana Sport Invernali",
+      "url": "https://www.fisi.org/goggia-altro-passo-in-avanti-e-terza-nella-discesa-bis-di-beaver-creek-huetter-fa-doppietta/",
+      "publishedDate": "2026-12-12"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Stati Uniti, ai repubblicani gli ultimi due seggi della Louisiana",
+      "summary": "I candidati repubblicani hanno vinto i due ballottaggi per la Camera in Louisiana. Il risultato conclude le ultime sfide congressuali delle elezioni di metà mandato, che hanno assegnato la maggioranza della Camera ai democratici.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/sito/notizie/mondo/nordamerica/2026/12/13/usa-i-repubblicani-vincono-gli-ultimi-due-seggi-per-la-camera-in-louisiana_b2c8c6aa-03c6-47aa-a572-5870dbe94bcf.html",
+      "publishedDate": "2026-12-13"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Mattarella celebra sessant’anni di cooperazione con l’America Latina",
+      "summary": "A Roma il presidente della Repubblica è intervenuto all’anniversario dell’Organizzazione Internazionale Italo-Latino Americana. Ha richiamato il valore della cooperazione fra Stati e del multilateralismo.",
+      "source": "Quirinale",
+      "url": "https://www.quirinale.it/it/discorso/intervento-presidente-repubblica-sergio-mattarella-occasione-60-anniversario-istituzione-organizzazione-internazionale-italo-latino-americana-iila",
+      "publishedDate": "2026-12-11"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Monte Argentario tra le località premiate da UN Tourism",
+      "summary": "L’organizzazione delle Nazioni Unite per il turismo ha riconosciuto 49 comunità nell’edizione 2026 del programma Best Tourism Villages. Tra queste c’è il comune toscano di Monte Argentario. I riconoscimenti sono stati annunciati a Buenos Aires.",
+      "source": "UN Tourism",
+      "url": "https://www.untourism.int/news/un-tourism-announces-best-tourism-villages-2026"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Trent’anni di volontariato con i bambini in ospedale",
+      "summary": "L’associazione ABIO Bergamo celebra l’anniversario all’Auditorium Lucio Parenzan del Papa Giovanni XXIII. Oggi porte aperte alle 15 per la mostra fotografica e spettacolo dalle 16.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/evento/abio-compie-trentanni-pomeriggio-speciale-al-papa-giovanni/"
     }
   ]
 }
