@@ -2,9 +2,9 @@
   "date": "2026-12-14",
   "day": "lunedì",
   "dateLabel": "Lunedì 14 dicembre 2026",
-  "updated": "ore 06:04",
-  "roman": "Da verificare.",
-  "franciscan": "Da verificare.",
+  "updated": "ore 10:18",
+  "roman": "Memoria di san Giovanni della Croce, presbitero e dottore della Chiesa, secondo la Conferenza Episcopale Italiana.",
+  "franciscan": "L’ordo francescano per Francia e Belgio riporta la memoria di san Giovanni della Croce. Non è indicata una celebrazione propria francescana per questo giorno.",
   "items": [
     {
       "section": "In primo piano",
@@ -12,6 +12,69 @@
       "summary": "La presidente del Consiglio Giorgia Meloni è arrivata a Miami con il ministro dell'Economia Giancarlo Giorgetti per il vertice del Gruppo dei Venti, previsto il quattordici e quindici dicembre. Donald Trump ha indicato la guerra in Ucraina tra i temi dei colloqui. È prevista la partecipazione a distanza del presidente russo Vladimir Putin.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/al-via-il-vertice-trump-e-sicuro-che-i-leader-saranno-rispettosi-nei-confronti_e4734df5-4415-4ecc-a654-9fee093a1e32.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Atalanta-Genoa, deviano tre linee di autobus",
+      "summary": "Lunedì quattordici dicembre, dalle quindici e trenta a fine servizio, le linee tre, sei e nove cambiano percorso per la chiusura di via del Lazzaretto. L’azienda dei trasporti pubblica nell’avviso i percorsi sostitutivi.",
+      "source": "ATB",
+      "url": "https://cdn.atb.bergamo.it/avvisi/atalanta-genoa"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Luciano Canfora al Donizetti in collegamento video",
+      "summary": "Alle diciotto e trenta, il Teatro Donizetti ospita la presentazione del ciclo Lezioni di Storia dedicato a Oriente e Occidente. Lo storico Luciano Canfora interviene da remoto. L’incontro è riservato al pubblico in sala e non sarà diffuso online.",
+      "source": "Fondazione Teatro Donizetti",
+      "url": "https://www.teatrodonizetti.it/luciano-canfora-e-larte-della-guerra-tra-oriente-e-occidente/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Cornale di Pradalunga saluta Paolo Carrara",
+      "summary": "La comunità di Cornale di Pradalunga dà l’ultimo saluto nel pomeriggio a Paolo Carrara, morto l’otto dicembre. Il cinquantanovenne era rimasto coinvolto il cinque novembre in un incidente in moto nel tratto milanese dell’autostrada A4.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/valle-seriana/in-moto-contro-unauto-in-a4-paolo-carrara-muore-dopo-oltre-un-mese-o_4015228_11/"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Manovra, raggiunta un’intesa sulla proposta di condono edilizio",
+      "summary": "La mediazione tra i ministeri prevede dodici mesi effettivi per i pareri delle soprintendenze. Il Ministero della Cultura ha dato il proprio assenso alla soluzione. Il testo deve ancora passare in Parlamento come emendamento alla legge di bilancio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Costa e von der Leyen incontrano Xi Jinping a Miami",
+      "summary": "Al vertice del Gruppo dei Venti, i presidenti del Consiglio europeo e della Commissione hanno chiesto di tradurre i colloqui commerciali in risultati concreti, tra cui un migliore accesso ai mercati. Hanno inoltre ribadito il sostegno europeo a una pace giusta e duratura in Ucraina.",
+      "source": "Consiglio europeo",
+      "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Si apre la plenaria di dicembre del Parlamento europeo",
+      "summary": "L’ultima seduta plenaria dell’anno è in programma dal quattordici al diciassette dicembre. Fra i temi in agenda ci sono misure per semplificare le regole del settore automobilistico. Martedì è prevista la consegna del premio Sacharov alla Corte penale internazionale e ai suoi funzionari.",
+      "source": "Parlamento europeo",
+      "url": "https://research.europarl.europa.eu/home/topics/plenary-session/plenary-session-december-2026.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Geminidi, ancora una finestra per osservare le meteore",
+      "summary": "L’Istituto nazionale di astrofisica indica che lo sciame resta interessante anche nelle prime ore della notte fra il quattordici e il quindici dicembre. Le Geminidi sono legate all’asteroide Fetonte. Cielo sereno e poca luce artificiale favoriscono l’osservazione a occhio nudo.",
+      "source": "Istituto nazionale di astrofisica",
+      "url": "https://sorvegliatispaziali.inaf.it/notti-di-meteore-dicembre-2026/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Leone XIV annuncia sette nuovi cardinali",
+      "summary": "Durante l’Angelus di domenica tredici dicembre, il Papa ha annunciato che creerà sette cardinali il ventidue febbraio duemilaventisette, nella prima giornata del concistoro già convocato. Tra i nominati c’è Filippo Iannone, prefetto del Dicastero per i vescovi.",
+      "source": "Sala Stampa della Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/12/13/1017/01877.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Champions Cup, il Connacht vince in casa dell’Exeter",
+      "summary": "Nella seconda giornata della coppa europea di rugby, gli irlandesi del Connacht hanno battuto per ventotto a diciannove gli Exeter Chiefs. All’intervallo il punteggio era in parità, quattordici a quattordici. Mack Hansen ha segnato una delle mete che hanno fatto la differenza nella ripresa.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2026/dec/13/exeter-connacht-champions-cup-rugby-union-match-report"
     }
   ]
 }
