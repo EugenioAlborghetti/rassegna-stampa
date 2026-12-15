@@ -2,9 +2,9 @@
   "date": "2026-12-15",
   "day": "martedì",
   "dateLabel": "Martedì 15 dicembre 2026",
-  "updated": "ore 06:01",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 07:10",
+  "roman": "Martedì della terza settimana di Avvento, feria. Colore liturgico viola secondo il calendario della Conferenza Episcopale Italiana.",
+  "franciscan": "Nell’ordo francescano per Francia e Belgio il quindici dicembre è una feria di Avvento, senza memoria propria indicata. Non verificato il calendario della provincia italiana.",
   "items": [
     {
       "section": "In primo piano",
@@ -12,6 +12,76 @@
       "summary": "Il quattordici dicembre, al vertice di Miami, Vladimir Putin è intervenuto in videocollegamento dichiarandosi disponibile al dialogo, ma negando che l'attacco russo all'Ucraina costituisca un'invasione. Giorgia Meloni ha ribadito la condanna dell'invasione russa e chiesto un cessate il fuoco duraturo. La presidente della Commissione europea Ursula von der Leyen ha sollecitato Mosca a porre fine alla guerra. Il vertice prosegue oggi.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/meloni-quella-della-russia-e-stata-uninvasione-che-continuiamo-a-condannare_e4734df5-4415-4ecc-a654-9fee093a1e32.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "BergamoScienza apre la raccolta di proposte per il 2027",
+      "summary": "Il festival dedicherà la prossima edizione ai futuri possibili della ricerca, dalla transizione energetica all’intelligenza artificiale. Fino al quattordici febbraio si possono proporre attività come laboratori, mostre e spettacoli.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/cultura-e-spettacoli/bergamoscienza-ora-guarda-alle-sfide-dei-futuri-impossibili-o_4015929_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Incendio a Trescore, i vicini mettono in salvo una novantenne",
+      "summary": "Una donna è stata portata fuori da casa dai vicini dopo che un incendio si era sviluppato al piano terra. I vigili del fuoco hanno spento le fiamme. La donna è stata accompagnata in pronto soccorso per accertamenti e l’abitazione è inagibile.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/valle-cavallina/rogo-in-casa-a-trescore-90enne-salvata-da-due-vicini-era-immobilizzata-o_4015927_11/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Esportazioni bergamasche in calo nei primi nove mesi",
+      "summary": "Le vendite all’estero della provincia sono scese dell’uno virgola sei per cento rispetto allo stesso periodo del duemilaventicinque. Il valore si ferma a circa quindici miliardi e trecento milioni di euro, mentre il dato lombardo e quello nazionale crescono.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/economia/bergamo-lexport-non-brilla-nei-primi-nove-mesi-calo-dell16-o_4015931_11/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Le imprese prevedono trecentocinquantatremila ingressi a dicembre",
+      "summary": "Secondo l’indagine di Unioncamere e Ministero del Lavoro, le entrate previste crescono dello zero virgola nove per cento rispetto a un anno prima. Turismo, ristorazione e commercio ne concentrano quasi centotrentamila. Si tratta di programmi delle imprese, non di assunzioni già avvenute.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/14/unioncamere-353mila-entrate-programmate-dalle-imprese-a-dicembre_9d33f3e5-2fc6-4c7a-b760-e5e400b0e387.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Mirafiori, altra cassa integrazione sulla linea della Cinquecento",
+      "summary": "Secondo i rappresentanti sindacali, Stellantis ha comunicato un nuovo periodo di cassa integrazione dal ventuno al trentuno dicembre per la linea della Fiat Cinquecento. L’attività è prevista in ripresa il sette gennaio su un solo turno.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/a-mirafiori-cassa-integrazione-dal-21-al-31-dicembre-sulla-linea-della-500_4b7a4c95-b3e5-474b-9e31-7c831790e21a.html"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Standard and Poor’s alza il giudizio su UniCredit",
+      "summary": "L’agenzia ha portato il giudizio sul credito a lungo termine della banca da A meno ad A, con prospettive stabili. La decisione segue la conclusione dell’offerta su Commerzbank. Sono migliorati anche i giudizi sulle controllate tedesca e austriaca di UniCredit.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Premio Sacharov, oggi la consegna alla Corte penale internazionale",
+      "summary": "A mezzogiorno, durante la seduta plenaria a Strasburgo, la presidente del Parlamento europeo Roberta Metsola consegnerà il premio per la libertà di pensiero alla Corte penale internazionale e ai suoi funzionari. L’ufficio italiano del Parlamento segue la cerimonia da Roma.",
+      "source": "Parlamento europeo",
+      "url": "https://rome.europarl.europa.eu/sakharov-prize-2026"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "A Bruxelles il confronto sui limiti alla pesca per il 2027",
+      "summary": "I ministri europei cercano un’intesa sulle possibilità di pesca per il prossimo anno. Il confronto riguarda, tra gli altri, il Mediterraneo, il Mar Nero, l’Atlantico e il Mare del Nord. Per alcuni stock atlantici e del Mare del Nord si discutono anche gli anni successivi.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_terraegusto/notizie/in_breve/2026/12/14/al-via-consiglio-agrifish-si-cerca-lintesa-sugli-stock-ittici-nel-mediterraneo_48c71837-3dfa-402f-b16a-fcb5ffab1a54.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Bergamo l’anteprima di Digby e Camille",
+      "summary": "Alle venti e trenta il cinema Conca Verde ospita l’anteprima italiana del documentario australiano sull’autonomia di una coppia con sindrome di Down. È annunciata la presenza del regista Trevor Graham. Proiezione in inglese con sottotitoli italiani.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/cultura-e-spettacoli/digby-amp-camille-lamore-oltre-gli-stereotipi-anteprima-al-cinema-conca-v-o_4015332_11/"
+    },
+    {
+      "section": "Sport",
+      "title": "L’Atalanta batte il Genoa tre a zero",
+      "summary": "Elmas, Krstović e Scamacca hanno segnato nella partita di lunedì sera alla New Balance Arena. La squadra di Maurizio Sarri, all’ottavo risultato utile di fila fra campionato e coppe, sale a ventidue punti e raggiunge il Bologna.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/tris-al-genoa-firmato-da-elmas-krstovic-e-scamacca"
     }
   ]
 }
