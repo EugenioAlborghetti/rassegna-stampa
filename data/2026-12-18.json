@@ -2,9 +2,9 @@
   "date": "2026-12-18",
   "day": "venerdì",
   "dateLabel": "Venerdì 18 dicembre 2026",
-  "updated": "ore 05:56",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 05:58",
+  "roman": "Feria propria del 18 dicembre, terza settimana di Avvento. Colore viola. Prima lettura: Geremia 23, 5-8. Vangelo: Matteo 1, 18-24. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Memoria francescana propria non verificata.",
   "items": [
     {
       "section": "Mercati e finanza",
@@ -12,6 +12,62 @@
       "summary": "La banca centrale giapponese ha aumentato oggi il costo del denaro di un quarto di punto percentuale. È il terzo rialzo dell’anno e porta il tasso al livello più elevato dal 1995. La decisione risponde alle pressioni inflazionistiche, alimentate anche dal costo delle importazioni e dalla debolezza dello yen.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bank-of-japan-alza-i-tassi-all150-ai-massimi-dal-1995_71345022-8423-4d8f-a89b-a63730068299.html"
+    },
+    {
+      "section": "Lombardia",
+      "title": "Smog, nuove limitazioni temporanee in otto province",
+      "summary": "Da venerdì 18 dicembre entrano in vigore le misure antinquinamento di primo livello nei comuni interessati di otto province lombarde, compresa Bergamo. La decisione segue i superamenti dei limiti delle polveri sottili rilevati dall’agenzia regionale per l’ambiente. A Cremona rimangono le misure di secondo livello.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/17/peggiora-la-qualita-dellaria-a-bergamo-e-in-8-province-lombarde-scattano-le-misure-antinquinamento/945361/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Orio al Serio, convalidato un arresto per tentata rapina",
+      "summary": "Un uomo di 36 anni è accusato di aver tentato di sottrarre l’arma a una guardia giurata all’aeroporto. Il giudice ha convalidato l’arresto e disposto il divieto di dimora a Bergamo e provincia. La responsabilità penale resta da accertare.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/17/tentata-rapina-in-aeroporto-36enne-afferra-per-il-bavero-della-giacca-la-guardia-giurata-e-tenta-di-rubarle-la-pistola/945185/"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta qualificata direttamente agli ottavi europei",
+      "summary": "Giovedì sera a Bergamo i nerazzurri hanno battuto il Mjällby per quattro a zero. Scamacca ha segnato due reti, mentre Samardžić ed Éderson hanno completato il risultato. La squadra termina la fase campionato della Conference League al terzo posto con tredici punti.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/poker-al-mjallby-atalanta-agli-ottavi-di-uefa-conference-league"
+    },
+    {
+      "section": "In primo piano",
+      "title": "La Banca centrale europea aumenta i tassi",
+      "summary": "Il Consiglio direttivo ha deciso il 17 dicembre un aumento di un quarto di punto percentuale dei tre tassi ufficiali. La banca centrale indica come motivo il persistente rincaro dell’energia e il rischio di ulteriori pressioni sui prezzi. Le nuove proiezioni stimano un’inflazione media del 3,1 per cento nel 2027.",
+      "source": "Banca centrale europea",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Politica industriale europea, rinviata l’intesa sull’auto",
+      "summary": "I rappresentanti dei ventisette Stati membri non hanno raggiunto un accordo sulle misure relative al settore automobilistico e alla produzione europea. Il negoziato dovrà proseguire: non è stata ancora adottata una decisione definitiva.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Dompé annuncia una designazione accelerata per una terapia oculare",
+      "summary": "Secondo un comunicato aziendale, l’autorità statunitense per i farmaci ha attribuito all’isociclosporina cloridrato la designazione di terapia innovativa per la cheratocongiuntivite atopica. La procedura può facilitare lo sviluppo del trattamento, ma non equivale a un’autorizzazione alla vendita.",
+      "source": "Dompé / Business Wire",
+      "url": "https://www.ansa.it/sito/notizie/economia/business_wire/2026/12/18/dompe-riceve-la-designazione-di-breakthrough-therapy-terapia-innovativa-dallfda-statunitense-per_73632509-c759-4f5b-bbce-de6136bef91f.html"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Attesi nuovi dati economici e appuntamenti istituzionali",
+      "summary": "Oggi sono previste la diffusione dei dati Istat sul fatturato e sulle costruzioni e la pubblicazione delle proiezioni economiche della Banca d’Italia. In Vaticano sono in programma la predica d’Avvento e un incontro del Papa con i ragazzi dell’Azione Cattolica.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Toscana nordoccidentale, allerta idrogeologica gialla",
+      "summary": "La Protezione civile regionale ha emesso un avviso valido per venerdì 18 dicembre. Sono previste precipitazioni anche a carattere temporalesco, soprattutto nelle province settentrionali e sui rilievi. Una temporanea attenuazione è attesa in serata.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/toscana/notizie/2026/12/17/maltempo-codice-giallo-per-la-toscana-nord-ovest_d4a18099-e4e2-400a-8877-fbf1fca3170c.html"
     }
   ]
 }
