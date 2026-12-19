@@ -2,16 +2,184 @@
   "date": "2026-12-19",
   "day": "sabato",
   "dateLabel": "Sabato 19 dicembre 2026",
-  "updated": "ore 05:56",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:20",
+  "roman": "Feria propria del 19 dicembre, terza settimana di Avvento. Colore viola. Prima lettura: Giudici 13, 2–7.24–25a; Salmo 70; Vangelo: Luca 1, 5–25. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Memoria francescana propria non verificata.",
   "items": [
     {
       "section": "In primo piano",
-      "title": "Manovra, prosegue l'esame notturno alla Camera",
-      "summary": "La commissione Bilancio ha approvato modifiche sulle concessioni idroelettriche e una proposta sperimentale di pensionamento anticipato per il 2027. Il testo resta all'esame parlamentare e le disposizioni non sono ancora in vigore. L'arrivo in Aula è previsto domenica.",
+      "title": "Via libera della commissione Bilancio, manovra attesa in Aula",
+      "summary": "La commissione Bilancio della Camera ha concluso l’esame e ha dato mandato ai relatori. Nel testo figurano le modifiche sul condono e la proposta sperimentale di pensionamento anticipato. L’esame in Aula è previsto domenica 20 dicembre. Le misure non sono ancora in vigore.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Fornovo San Giovanni ridistribuisce parte delle tariffe dei matrimoni civili",
+      "summary": "La Giunta ha approvato un regolamento che destina il trenta per cento delle tariffe ai dipendenti coinvolti nell’organizzazione. La misura riguarda anche il personale che si occupa delle pratiche amministrative.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/fornovo-il-30-degli-incassi-dei-matrimoni-ai-dipendenti-comunali-che-se-ne-occupano/945655/"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Al Paleocapa si impara a riparare e riutilizzare",
+      "summary": "Nel progetto EspeRiciclo gli studenti dell’istituto bergamasco recuperano arredi e riparano apparecchiature. I più giovani si occupano di raccolta, monitoraggio dei consumi e sensibilizzazione. Il gruppo si riunisce volontariamente fuori dall’orario di lezione.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/espericiclo-quando-la-sostenibilita-diventa-pratica-quotidiana/945554/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Fine settimana nuvoloso, neve possibile in montagna",
+      "summary": "Per sabato il Centro Meteo Lombardo prevede una pausa delle precipitazioni nel pomeriggio, con nuvolosità più persistente in pianura. La pioggia può tornare in serata; in montagna sono attese nuove nevicate.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/weekend-ancora-perturbato-pioggia-e-neve-in-montagna-poi-qualche-schiarita/945794/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Via dei Caniana, riapertura entro dicembre in dubbio",
+      "summary": "A Bergamo, i lavori rendono incerta la riapertura di via dei Caniana entro fine anno. La riapertura a dicembre era stata indicata dall’impresa come obiettivo anticipato, non come termine garantito.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/bergamo-citta/bergamo-a-rischio-la-riapertura-entro-la-fine-dellanno-di-via-dei-caniana-o_4017358_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Più pedoni feriti sulle strade bergamasche",
+      "summary": "Venerdì pomeriggio si sono verificati diversi investimenti pedonali in provincia di Bergamo. Sei persone sono rimaste ferite, una in condizioni gravi secondo il primo resoconto. Le dinamiche dei singoli episodi sono in accertamento.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/18/raffica-di-investimenti-pedonali-sulle-strade-bergamasche-sei-feriti-in-meno-di-unora-uno-grave/945681/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Banca d’Italia: crescita stimata allo zero virgola nove per cento nel 2026",
+      "summary": "Le nuove proiezioni indicano, a parità di giornate lavorative, una crescita del prodotto interno lordo dello zero virgola nove per cento nel 2026 e dello zero virgola sette nel 2027. La stima del 2028 è stata rivista leggermente al rialzo rispetto a ottobre.",
+      "source": "Banca d’Italia",
+      "url": "https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Fatturato industriale in crescita in valore, ma non in volume",
+      "summary": "Per ottobre, l’Istat rileva che il fatturato industriale aumenta del sei virgola sette per cento in valore su base annua, mentre in volume cala dell’uno virgola tre per cento. I volumi sul mercato interno scendono, mentre quelli sul mercato estero aumentano.",
+      "source": "Istat",
+      "url": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Costruzioni, produzione in lieve ripresa a ottobre",
+      "summary": "L’indice della produzione nelle costruzioni sale dello zero virgola sei per cento rispetto a settembre. Il confronto con ottobre dell’anno precedente resta negativo, con un calo dell’uno virgola otto per cento.",
+      "source": "Istat",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Adesione all’Unione europea, aperti gli ultimi gruppi di capitoli con Ucraina e Moldova",
+      "summary": "Il diciotto dicembre si sono aperti gli ultimi due gruppi di capitoli dei negoziati per ciascuno dei due Paesi. Riguardano la transizione verde e la connettività, oltre a risorse, agricoltura e coesione. L’apertura non equivale alla conclusione del negoziato.",
+      "source": "Consiglio dell’Unione europea",
+      "url": "https://www.consilium.europa.eu/it/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Una corte federale mantiene il blocco al divieto per studenti stranieri di Harvard",
+      "summary": "La corte d’appello federale di Boston ha respinto la richiesta dell’amministrazione statunitense di ripristinare il divieto di ingresso per studenti stranieri diretti ad Harvard. Resta quindi fermo il provvedimento contestato mentre prosegue la vicenda giudiziaria.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_734dada9-73d5-4e0d-896f-d8d90e3801bf.html"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Lampedusa, aperta un’inchiesta sul naufragio",
+      "summary": "La Procura di Agrigento ha aperto un’indagine per naufragio colposo dopo la tragedia al largo di Lampedusa. Secondo il bilancio riportato venerdì sera, quindici persone sono morte e trentadue sono sopravvissute. L’indagine dovrà chiarire la dinamica.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sicilia/notizie/2026/12/18/naufragio-lampedusa-la-procura-di-agrigento-apre-uninchiesta_4ab07189-b965-4746-bde0-5d82e28b73fc.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Sofia Goggia terza nel primo supergigante di Sankt Moritz",
+      "summary": "La bergamasca ha chiuso alle spalle della statunitense Lauren Macuga e dell’austriaca Cornelia Hütter nella gara di venerdì. Laura Pirovano è quarta. Goggia mantiene il pettorale di leader della specialità.",
+      "source": "Federazione Italiana Sport Invernali",
+      "url": "https://www.fisi.org/goggia-ancora-un-podio-sofia-e-terza-nel-complicato-sg-di-st-moritz-vince-macuga-pirovano-4-a/"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "L’Agenzia spaziale europea approva la firma di nuove proroghe con la NASA",
+      "summary": "Il Consiglio dell’Agenzia spaziale europea, riunito a Frascati, ha approvato la firma delle proroghe di tre accordi di cooperazione scientifica. Una riguarda il telescopio spaziale James Webb, con estensione prevista fino al marzo 2037.",
+      "source": "Agenzia spaziale europea",
+      "url": "https://www.esa.int/it/articoli/key-outcomes-of-the-353rd-esa-council-meeting"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Aumenta l’attività delle infezioni respiratorie in Europa",
+      "summary": "Il bollettino europeo della settimana cinquanta rileva un aumento dell’attività delle malattie respiratorie nell’Unione europea e nello Spazio economico europeo. Circolano contemporaneamente il virus influenzale, quello della COVID-19 e il virus respiratorio sinciziale.",
+      "source": "Centro europeo per la prevenzione e il controllo delle malattie",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-50-december-2026"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Il catalogo fisico di Celentano passa alla distribuzione Warner Music Italy",
+      "summary": "Warner Music Italy ha annunciato una licenza per distribuire il catalogo di Adriano Celentano su compact disc e vinile. L’accordo riguarda la distribuzione fisica, non l’acquisto dell’intero repertorio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/18/warner-music-italy-acquisisce-licenza-distribuzione-del-catalogo-fisico-di-celentano_d8722f71-868b-4864-abb3-f9ceb782dc6d.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Al Bernareggi tre Natività tra Cavagna e Salmeggia",
+      "summary": "La mostra Una notte a Betlemme riunisce tre dipinti al Museo Diocesano Bernareggi. La grande tela di Cavagna dalla Basilica di Santa Maria Maggiore è collocata in modo da essere osservata da vicino. La mostra prosegue fino al sette febbraio.",
+      "source": "Museo Diocesano Bernareggi",
+      "url": "https://www.ilbernareggi.it/una-notte-a-betlemme/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Concerto di Natale con Rosalba Piccinni in Città Alta",
+      "summary": "All’auditorium del Seminario di Bergamo è in programma oggi lo spettacolo In ascolto, dedicato all’empatia. L’iniziativa unisce musica e solidarietà. L’ingresso è gratuito su prenotazione.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://utenti.ecodibergamo.it/stories/premium/cultura-e-spettacoli/torna-la-magia-del-concerto-di-natale-in-citta-alta-con-rosalba-piccinni-come-o_4016692_11/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Presepi, concerti e mercatini nella Bergamasca",
+      "summary": "Nel fine settimana sono in programma la mostra di presepi ad Almè, la Casa bergamasca di Babbo Natale a Clusone e un tributo agli 883 al Serassi di Villa d’Almè. L’agenda raccoglie gli appuntamenti di sabato e domenica.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/mercatini-e-concerti-di-natale-tributo-agli-883-balli-e-cucina-tipica-il-week-end-in-provincia/936556/"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Aggiornato il cruscotto statistico sul piano di ripresa",
+      "summary": "L’Istat e la Ragioneria generale dello Stato hanno aggiornato il cruscotto dedicato al Piano nazionale di ripresa e resilienza. Consente di consultare centodiciassette indicatori di contesto e di esplorarli per misura e territorio, quando disponibili.",
+      "source": "Istat",
+      "url": "https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Adesione dell’Albania, chiuso in via provvisoria il capitolo sulle reti",
+      "summary": "L’Unione europea e l’Albania hanno chiuso provvisoriamente il capitolo negoziale sulle reti transeuropee. Riguarda le infrastrutture di trasporto, telecomunicazioni ed energia. La chiusura del singolo capitolo non conclude il percorso di adesione.",
+      "source": "Consiglio dell’Unione europea",
+      "url": "https://www.consilium.europa.eu/ro/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/"
+    },
+    {
+      "section": "Sport",
+      "title": "L’Atalanta prepara la sfida casalinga con il Napoli",
+      "summary": "Dopo la qualificazione agli ottavi di Conference League, l’Atalanta torna a concentrarsi sulla Serie A. Per sabato il club ha programmato un allenamento a porte chiuse a Zingonia. La partita con il Napoli è prevista domenica sera a Bergamo.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/qui-zingonia-notiziario-del-18-dicembre"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Carta di Roma: più titoli sulle migrazioni nonostante il calo degli sbarchi",
+      "summary": "Il rapporto annuale, presentato venerdì, registra nei periodi osservati un calo degli sbarchi e un aumento dei titoli sulle migrazioni. L’analisi esamina anche il linguaggio allarmistico e l’uso di etichette stigmatizzanti sui social.",
+      "source": "NEV",
+      "url": "https://www.nev.it/nev/2026/12/18/notizie-fuori-posto-presentato-stamane-il-rapporto-di-carta-di-roma-2026/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Avengers guida gli incassi nelle sale italiane",
+      "summary": "Avengers: Doomsday è in testa al botteghino italiano. Secondo i dati riportati da MYmovies, con gli incassi di giovedì il film ha superato i sei milioni e quattrocentomila euro dall’uscita. Il dato precede il primo fine settimana completo.",
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/cinemanews/2026/197802/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Alla Sala Manzù una mostra sul pittore Angelo Capelli",
+      "summary": "La Sala Manzù di Bergamo ospita la prima mostra postuma dedicata ad Angelo Capelli. L’esposizione, inaugurata il diciotto dicembre, ha il patrocinio del Comune e della Provincia.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/18/alla-sala-manzu-mostra-dedicata-al-pittore-angelo-capelli/945526/"
     }
   ]
 }
