@@ -2,16 +2,184 @@
   "date": "2026-12-20",
   "day": "domenica",
   "dateLabel": "Domenica 20 dicembre 2026",
-  "updated": "ore 05:57",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:24",
+  "roman": "IV domenica di Avvento, anno B. Colore liturgico: viola. Prima lettura: 2Sam 7,1–5.8b–12.14a.16. Salmo: 88 (89). Seconda lettura: Rm 16,25–27. Vangelo: Lc 1,26–38. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Nessuna memoria francescana propria verificata per questa data.",
   "items": [
     {
       "section": "In primo piano",
       "title": "Manovra, oggi previsto il passaggio in Aula alla Camera",
-      "summary": "La commissione Bilancio ha concluso sabato l’esame della legge di bilancio e ha conferito il mandato ai relatori. La discussione in Assemblea è prevista oggi alle sedici. Le modifiche approvate in commissione non sono ancora legge.",
+      "summary": "La commissione Bilancio ha concluso sabato l’esame della legge di bilancio e ha conferito il mandato ai relatori. La discussione in Assemblea è prevista oggi alle sedici. Le modifiche approvate in commissione non sono ancora legge. Il calendario della Camera indica che le votazioni non inizieranno prima delle diciannove.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_2bd9cfa4-1480-413e-935b-30de069886ad.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Greenway del Morla, progetto per sostituire tre passerelle",
+      "summary": "La giunta di Bergamo ha approvato il progetto di fattibilità per rifare tre attraversamenti ciclopedonali lungo la Greenway. L’investimento previsto è di 450 mila euro. Le nuove strutture in acciaio Corten sostituirebbero le vecchie passerelle e ridurrebbero la manutenzione.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/greenway-via-le-vecchie-passerelle-sul-morla-tre-nuovi-attraversamenti-in-acciaio-corten/945850/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Autobus deviati nell’area dello stadio dalle 18",
+      "summary": "Per la chiusura di via del Lazzaretto in occasione di Atalanta-Napoli, Azienda Trasporti Bergamo annuncia deviazioni da domenica alle diciotto fino al termine del servizio. L’avviso specifica le fermate e i percorsi sostitutivi.",
+      "source": "ATB",
+      "url": "https://atb.bergamo.it/avvisi/atalanta-napoli"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "La Babbo Running parte dal Sentierone",
+      "summary": "La sedicesima edizione della corsa e camminata natalizia prevede la partenza alle dieci e trenta dal Sentierone. Il percorso di cinque chilometri collega Città Bassa e Città Alta passando lungo le Mura venete.",
+      "source": "Babbo Running",
+      "url": "https://www.babborunning.it/bergamo-20-dicembre-2026/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Seriate presenta la dote educativa per i nuovi nati",
+      "summary": "L’iniziativa Crescere a Seriate è stata presentata sabato durante la festa alla Casetta sul Serio. Il progetto comunale sostiene l’accesso ai servizi per l’infanzia delle famiglie con bambini nati dal primo novembre 2025 al 31 dicembre 2026.",
+      "source": "Comune di Seriate",
+      "url": "https://comune.seriate.bg.it/novita/crescere-a-seriate-dote-educativa-nuovi-nati/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "A Foppolo riparte la stagione sciistica",
+      "summary": "Il comprensorio ha annunciato l’apertura della settantottesima stagione per sabato 19 dicembre. La novità è la sostituzione della storica seggiovia del Montebello con una quadriposto. Le condizioni dei singoli impianti possono variare con il meteo.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/18/foppolo-inaugura-la-78a-stagione-sciistica-sabato-19-dicembre-il-debutto-della-stazione-rinnovata/945587/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Spiazzi di Gromo, esercitazioni per il soccorso sulle seggiovie",
+      "summary": "I vigili del fuoco di Bergamo si sono addestrati agli Spiazzi di Gromo per evacuare passeggeri da impianti bloccati. L’attività ha impegnato oltre sessanta operatori nell’arco di cinque giornate.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/i-vigili-del-fuoco-si-esercitano-per-salvare-i-passeggeri-di-una-seggiovia-bloccata/945804/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Da Clusone un ecografo per il pronto soccorso pediatrico di Bergamo",
+      "summary": "Una raccolta fondi in memoria di Matilde Valeri ha permesso di acquistare un ecografo per il pronto soccorso pediatrico del Papa Giovanni XXIII. L’iniziativa ha finanziato anche ottocento pasti per i genitori dei bambini ricoverati.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/18/un-ecografo-al-papa-giovanni-in-memoria-di-matilde-volevamo-fare-qualcosa-per-gli-altri/945564/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Orari natalizi per autobus, tram e funicolari di Bergamo",
+      "summary": "Le variazioni partono il 23 dicembre e durano fino al 6 gennaio. Azienda Trasporti Bergamo applicherà in genere l’orario del sabato senza corse scolastiche, mentre i tram seguiranno il feriale non scolastico. A Natale sono sospesi autobus, tram e funicolari.",
+      "source": "ATB e TEB",
+      "url": "https://www.atb.bergamo.it/comunicati-stampa/atb-e-teb-da-mercoledi-23-dicembre-in-vigore-gli-orari-natalizi"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Allerta arancione per rischio idrogeologico in quattro regioni",
+      "summary": "Per domenica la Protezione Civile ha valutato un’allerta arancione in settori di Liguria, Toscana, Friuli Venezia Giulia ed Emilia-Romagna. Il bollettino distingue le aree in allerta arancione da quelle in giallo.",
+      "source": "Protezione Civile",
+      "url": "https://www.protezionecivile.gov.it/it/comunicato-stampa/maltempo-allerta-arancione-friuli-venezia-giulia-liguria-emilia-romagna-e-toscana/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Nella Bergamasca attesa un’altra fase di piogge",
+      "summary": "Le previsioni diffuse sabato da Bergamo TV indicano una tregua domenica mattina prima di un nuovo peggioramento dal pomeriggio. Nella notte la neve potrebbe scendere fino a circa 1.100 o 1.200 metri.",
+      "source": "Bergamo TV",
+      "url": "https://utenti.ecodibergamo.it/videos/bergamo-tv/tg/meteo-le-previsioni-per-domenica-20-dicembre-o_1335917_44/"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Fiumicino, attesi oltre tre milioni di passeggeri nelle feste",
+      "summary": "Aeroporti di Roma stima oltre tre milioni di passeggeri a Fiumicino tra il 19 dicembre e il 10 gennaio, il tre per cento in più rispetto allo stesso periodo dell’anno scorso. Tra i giorni più intensi sono indicati il 20 e il 27 dicembre e il 3 gennaio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/per-le-festivita-3-milioni-di-passeggeri-a-fiumicino-da-oggi-al-10-gennaio-3_27fec210-3f97-4cb1-a36e-0f46f6b02e0a.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Il CNEL invita i dipendenti a verificare il contratto collettivo",
+      "summary": "Il Consiglio nazionale dell’economia e del lavoro ha lanciato una campagna per far conoscere il proprio contratto. Con il codice alfanumerico di quattro caratteri sulla busta paga, i dipendenti privati possono consultare la scheda del contratto collettivo sul sito dell’ente.",
+      "source": "CNEL",
+      "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/news/detail/2026/12/18/lavoro--da-oggi-sulle-reti-rai-la-campagna-di-comunicazione-del-cnel--conosci-il-tuo-contratto--verifica-il-tuo-salario"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Germania, il Bundesrat avvia la valutazione sull’AfD",
+      "summary": "La camera che rappresenta i Länder ha dato il via libera a una commissione per valutare l’eventuale messa al bando di Alternativa per la Germania. Il voto non vieta l’attività del partito: avvia una valutazione preliminare.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Kiev indica Abu Dhabi come possibile sede di nuovi colloqui",
+      "summary": "Il presidente ucraino Volodymyr Zelensky ha indicato Abu Dhabi come possibile sede di un nuovo incontro tra Ucraina, Stati Uniti e Russia dopo le feste. Ha precisato che la proposta dipende dall’iniziativa statunitense. Non risulta una data concordata.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-999fc6bc-ac5f-482b-933d-9839134ab981.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Libano, l’Onu autorizza una fase transitoria per UNIFIL",
+      "summary": "Il Consiglio di sicurezza delle Nazioni Unite ha autorizzato la forza di interposizione in Libano a continuare alcune attività durante il ritiro. La decisione riguarda la fase transitoria del 2027, non un rinnovo integrale della missione.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/consiglio-sicurezza-onu-autorizza-alcune-missione-dellunifil-fino-al-2027_f1abec75-1f83-4c5a-af56-40220172ca88.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Gaza, il freddo aggrava l’emergenza negli alloggi di fortuna",
+      "summary": "Secondo quanto riferito da ANSA e France-Presse, tre neonati sono morti per il freddo nella Striscia di Gaza dall’inizio di novembre. Il bilancio è riportato dalle agenzie e riguarda il periodo da novembre, non un singolo episodio.",
+      "source": "ANSA e AFP",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_3fa24dbf-59a4-4bf3-9480-ee198952139d.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Trent’anni dalla morte di Marcello Mastroianni",
+      "summary": "Il 19 dicembre è ricorso il trentesimo anniversario della morte di Marcello Mastroianni, scomparso a Parigi nel 1996. Rai Storia gli ha dedicato un ritratto di Antonello Branca girato nel 1965, nel pieno della carriera internazionale dell’attore.",
+      "source": "Rai Storia",
+      "url": "https://www.raiplay.it/dirette/raistoria/Domenica-con---Primo-piano-Marcello-Mastroianni-un-Casanova-dei-nostri-tempi--525a4512-c64d-4147-a13b-8b48297abc8f.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Il Sandokan del 1976 torna su RaiPlay restaurato",
+      "summary": "A cinquant’anni dalla prima trasmissione, lo sceneggiato diretto da Sergio Sollima e interpretato da Kabir Bedi è tornato disponibile su RaiPlay dal 18 dicembre. La versione restaurata è stata presentata in anteprima al Cinema Massimo di Torino.",
+      "source": "Rai TGR Piemonte",
+      "url": "https://www.rainews.it/tgr/piemonte/video/2026/12/sandokan-ritorno-raiplay-cinema-tigre-malesia-salgari-bb179a7e-a76b-4a25-88c9-0cab13dd1761.html"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "In Carrara una visita guidata ai Tarocchi Colleoni",
+      "summary": "Oggi alle sedici l’Accademia Carrara propone un percorso tra le ventisei carte storiche della sua collezione e quattro carte di Alessandro Pessoli. È richiesta la prenotazione; disponibilità dei posti non verificata.",
+      "source": "Accademia Carrara",
+      "url": "https://lacarrara.it/evento/visita-guidata-i-tarocchi-colleoni/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Riccardo Muti porta Bellini nell’aula del Senato",
+      "summary": "Il concerto di Natale di Palazzo Madama è dedicato a Vincenzo Bellini. Riccardo Muti dirige l’Orchestra Giovanile Luigi Cherubini in una lezione-concerto, alla presenza del presidente della Repubblica Sergio Mattarella. La diretta su Rai 1 è annunciata poco dopo mezzogiorno.",
+      "source": "Riccardo Muti",
+      "url": "https://www.riccardomuti.com/event/concerto-di-natale-nellaula-del-senato-italiano/"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta-Napoli, le maglie della partita vanno all’asta",
+      "summary": "Alle venti e quarantacinque l’Atalanta ospita il Napoli nell’ultima partita casalinga prima delle feste. Le maglie indossate dai giocatori saranno messe all’asta dal 21 dicembre all’11 gennaio. Il club annuncia che il ricavato andrà in beneficenza.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/atalanta-napoli-la-partita-di-natale-2026"
+    },
+    {
+      "section": "Sport",
+      "title": "Volley Bergamo affronta Novara alle diciotto",
+      "summary": "La seconda giornata di ritorno della Serie A1 femminile propone il confronto tra Volley Bergamo e Igor Gorgonzola Novara. Il calendario della Lega fissa l’inizio alle diciotto di domenica 20 dicembre.",
+      "source": "Lega Volley Femminile",
+      "url": "https://www.legavolleyfemminile.it/2a_giornata_ritorno_20_12_2026___lvf_a1_fineco___risultati_e_classifica_785789/"
+    },
+    {
+      "section": "Sport",
+      "title": "Serie A, vittoria della Juventus a Roma e pari fra Milan e Como",
+      "summary": "La Juventus ha battuto la Roma per tre a zero all’Olimpico sabato sera. Milan e Como hanno pareggiato uno a uno. Il Sassuolo ha vinto quattro a uno contro il Parma.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-juve-batte-3-0-la-roma-allolimpico-cronaca-e-foto-milan-como-termina-1-1-al-sassuolo_3c30e99d-b3d1-42db-bc30-31fca60a0402.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Coppa del Mondo di sci, il meteo ferma due gare",
+      "summary": "Le condizioni del tempo hanno portato alla cancellazione delle gare di sabato a St. Moritz e in Val Gardena. In Svizzera è saltato il supergigante femminile; le gare cancellate si aggiungono a quelle da ricollocare nel calendario.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/19/sci-st.moritz-e-val-gardena-il-meteo-fa-saltare-le-gare-di-coppa_34402549-b3da-49ea-a244-321fdb95eb4e.html"
     }
   ]
 }
