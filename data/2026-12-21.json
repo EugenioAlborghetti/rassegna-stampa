@@ -3,8 +3,8 @@
   "day": "lunedì",
   "dateLabel": "Lunedì 21 dicembre 2026",
   "updated": "ore 06:04",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "roman": "Feria propria del 21 dicembre, quarta settimana di Avvento. Colore liturgico viola. San Pietro Canisio, presbitero e dottore della Chiesa, ricordato nel santorale. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Memoria propria non verificata.",
   "items": [
     {
       "section": "In primo piano",
@@ -12,6 +12,62 @@
       "summary": "Il ministro Luca Ciriani ha posto la questione di fiducia sulla legge di bilancio domenica sera. Le dichiarazioni di voto sono previste oggi, mentre il voto conclusivo sul provvedimento è atteso martedì. Il testo dovrà poi passare al Senato.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Maltempo, famiglia evacuata a Sant’Omobono Terme",
+      "summary": "Una frana ha costretto una famiglia a lasciare la propria abitazione domenica. BergamoNews segnala anche cadute di massi e alberi in Val Seriana.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/20/frana-a-santomobono-terme-una-famiglia-sfollata-massi-sulla-provinciale-tra-onore-e-castione/945975/"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta e Napoli pareggiano due a due",
+      "summary": "Nella partita di domenica a Bergamo, i nerazzurri hanno recuperato due volte lo svantaggio grazie a Kessie e Krstović. La squadra prolunga a dieci incontri la serie senza sconfitte nelle diverse competizioni.",
+      "source": "Atalanta",
+      "url": "https://en.atalanta.it/news/atalanta-battle-back-twice-against-napoli-the-2026-christmas-match-ends-2-2"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Rottamazione, proposta una nuova finestra per gli enti locali",
+      "summary": "La commissione Bilancio ha approvato una modifica che consentirebbe agli enti territoriali rimasti esclusi di aderire entro marzo 2027. Le domande dei contribuenti sarebbero previste a luglio. La disposizione attende l’approvazione definitiva.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_3248d05e-f45c-4e4d-b1ff-4ac4a6a948ea.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Memphis, liberato un uomo dopo vent’anni di detenzione",
+      "summary": "Negli Stati Uniti un uomo è stato scarcerato dopo circa vent’anni di detenzione perché riconosciuto innocente. ANSA ha riferito domenica della vicenda giudiziaria.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/scarcerato-dopo-20-anni-a-memphis-perche-innocente-il-giudice-si-commuove_9603e341-e959-45e3-b8fa-df57a1dba05b.html"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Stati Uniti, il Senato approva una riforma dello sport universitario",
+      "summary": "Il provvedimento approvato dal Senato statunitense riguarda le regole per i compensi degli atleti universitari e i loro trasferimenti. Il voto del Senato non equivale da solo all’entrata in vigore.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/senato-usa-approva-una-radicale-riforma-dello-sport-universitario_77843eb9-ca6f-493d-98bf-848bd09a0375.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Praga, due concerti chiudono la stagione dell’Istituto italiano di cultura",
+      "summary": "La stagione culturale del 2026 si è conclusa con le esibizioni della Nuova Orchestra da Camera Ferruccio Busoni e del pianista Cavestri. La notizia è stata diffusa domenica.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/news_dagli_istituti_di_cultura/2026/12/20/la-stagione-2026-dellistituto-di-cultura-di-praga-si-e-chiusa-con-due-concerti_0c094ea4-15c4-48cc-bb52-ac365ed5cec5.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Cinema americano, incassi record per Avengers e Dune",
+      "summary": "Secondo l’aggiornamento ANSA delle due e venti, il fine settimana cinematografico statunitense ha registrato incassi record con i due film Doomsday e Dune, per un totale riportato di 443 milioni di dollari.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/doomsday-e-dune-fanno-il-record-al-box-office-usa-443-milioni-di-dollari_3546382d-c803-4ffe-b6b3-13aa856559fc.html"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Sicilia, approvata la legge di stabilità regionale",
+      "summary": "L’Assemblea regionale siciliana ha approvato domenica la manovra da circa due miliardi di euro, dopo oltre venti ore di lavori. I voti favorevoli sono stati trentaquattro, con tre astensioni. Le opposizioni hanno lasciato l’aula.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sicilia/notizie/2026/12/20/finanziaria-via-libera-dallars-dopo-oltre-20-ore-di-seduta-daula_cfefcb58-f9ae-4a10-82dc-00f22e36a989.html"
     }
   ]
 }
