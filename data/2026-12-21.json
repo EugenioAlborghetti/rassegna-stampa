@@ -2,14 +2,14 @@
   "date": "2026-12-21",
   "day": "lunedì",
   "dateLabel": "Lunedì 21 dicembre 2026",
-  "updated": "ore 06:04",
-  "roman": "Feria propria del 21 dicembre, quarta settimana di Avvento. Colore liturgico viola. San Pietro Canisio, presbitero e dottore della Chiesa, ricordato nel santorale. Fonte: Conferenza Episcopale Italiana.",
+  "updated": "ore 10:18",
+  "roman": "Feria propria del 21 dicembre, quarta settimana di Avvento. Colore liturgico: viola. Prima lettura: Ct 2,8–14 oppure Sof 3,14–17. Salmo: 32 (33). Vangelo: Lc 1,39–45. San Pietro Canisio è ricordato separatamente nel santorale. Fonte: Conferenza Episcopale Italiana.",
   "franciscan": "Memoria propria non verificata.",
   "items": [
     {
       "section": "In primo piano",
       "title": "Manovra, oggi il voto di fiducia alla Camera",
-      "summary": "Il ministro Luca Ciriani ha posto la questione di fiducia sulla legge di bilancio domenica sera. Le dichiarazioni di voto sono previste oggi, mentre il voto conclusivo sul provvedimento è atteso martedì. Il testo dovrà poi passare al Senato.",
+      "summary": "Il ministro Luca Ciriani ha posto la questione di fiducia sulla legge di bilancio domenica sera. Alla Camera sono previste oggi le dichiarazioni di voto e la votazione sulla fiducia. Il voto finale sul provvedimento è atteso martedì, prima del passaggio al Senato.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
     },
@@ -58,7 +58,7 @@
     {
       "section": "Cultura, libri, spettacolo e società",
       "title": "Cinema americano, incassi record per Avengers e Dune",
-      "summary": "Secondo l’aggiornamento ANSA delle due e venti, il fine settimana cinematografico statunitense ha registrato incassi record con i due film Doomsday e Dune, per un totale riportato di 443 milioni di dollari.",
+      "summary": "Secondo ANSA, Doomsday e Dune hanno incassato insieme 443 milioni di dollari nel fine settimana in Nord America. L’incasso complessivo del mercato, considerando anche gli altri film in sala, è stato di 465 milioni.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/doomsday-e-dune-fanno-il-record-al-box-office-usa-443-milioni-di-dollari_3546382d-c803-4ffe-b6b3-13aa856559fc.html"
     },
@@ -68,6 +68,118 @@
       "summary": "L’Assemblea regionale siciliana ha approvato domenica la manovra da circa due miliardi di euro, dopo oltre venti ore di lavori. I voti favorevoli sono stati trentaquattro, con tre astensioni. Le opposizioni hanno lasciato l’aula.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sicilia/notizie/2026/12/20/finanziaria-via-libera-dallars-dopo-oltre-20-ore-di-seduta-daula_cfefcb58-f9ae-4a10-82dc-00f22e36a989.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "La Babbo Running richiama circa quattromila partecipanti",
+      "summary": "Circa quattromila persone hanno partecipato domenica alla sedicesima Babbo Running di Bergamo. La corsa e camminata non competitiva ha attraversato il centro e Città Alta lungo un percorso di cinque chilometri.",
+      "source": "Bergamo Tomorrow",
+      "url": "https://www.bergamotomorrow.it/2026/12/20/4mila-alla-babbo-running-giunta-alledizione-numero-sedici/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Completati i rilievi per rendere più accessibile la Via delle Sorelle",
+      "summary": "È stata completata la mappatura multisensoriale dei 130 chilometri del cammino tra Bergamo e Brescia. Il lavoro individua riferimenti lungo il percorso per facilitarne la fruizione da parte delle persone cieche e ipovedenti.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/19/completata-la-mappatura-multisensoriale-dei-130-chilometri-della-via-delle-sorelle/945674/"
+    },
+    {
+      "section": "Lombardia",
+      "title": "Smog, da oggi revocate le misure temporanee in nove province",
+      "summary": "Dopo due giorni con il particolato sotto la soglia prevista, decadono le misure antinquinamento straordinarie in nove province lombarde. Nel Bergamasco si disattiva il primo livello. Il provvedimento riguarda le misure temporanee, non le limitazioni permanenti.",
+      "source": "Mi-Lorenteggio",
+      "url": "https://www.mi-lorenteggio.com/2026/12/20/lombardia-smog-da-domani-disattivate-le-misure-antinquinamento-in-9-province/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Maltempo, allerta arancione in settori di tre regioni",
+      "summary": "Per lunedì la Protezione Civile ha valutato un’allerta arancione per rischio idraulico e idrogeologico su settori di Friuli Venezia Giulia, Emilia-Romagna e Campania. Alcune aree della Lombardia sono tra quelle in allerta gialla.",
+      "source": "Protezione Civile",
+      "url": "https://www.protezionecivile.it/it/comunicato-stampa/maltempo-allerta-arancione-su-settori-di-friuli-venezia-giulia-emilia-romagna-e-campania/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Maltempo in Trentino, domenica chiuso il passo Fedaia",
+      "summary": "Il bilancio diffuso domenica dalla Provincia autonoma di Trento segnala la chiusura del passo Fedaia per il pericolo di valanghe. Alle quote più basse, piogge e smottamenti hanno richiesto interventi su diverse strade provinciali.",
+      "source": "Provincia autonoma di Trento",
+      "url": "https://www.ufficiostampa.provincia.tn.it/content/view/pdf/316646#page=1"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Il Viminale prepara una missione in Ruanda per valutare un centro per i rimpatri",
+      "summary": "Secondo ANSA, una delegazione tecnica dovrebbe recarsi in Ruanda all’inizio dell’anno per valutare la fattibilità di un centro per i rimpatri. Si tratta di una verifica preliminare, non dell’apertura della struttura.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-litalia-accelera-sullhub-in-ruanda-missione-del-viminale_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Lampedusa, superstiti del naufragio trasferiti al porto",
+      "summary": "Domenica sera i 32 superstiti del naufragio di Cala Maluk hanno lasciato il centro di prima accoglienza di Lampedusa. Secondo ANSA, erano in attesa al porto commerciale per il trasferimento verso Porto Empedocle.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sicilia/notizie/2026/12/20/naufragio-lampedusa-superstiti-in-partenza-per-porto-empedocle_17726e7a-c9f2-459b-b963-4dfa78b9a7cf.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "A Bruxelles riprende il confronto europeo su auto e politica industriale",
+      "summary": "I rappresentanti permanenti aggiunti dei Paesi dell’Unione europea tornano a discutere lunedì delle misure per il settore automobilistico e della proposta per accelerare gli investimenti industriali. Secondo ANSA, restano divergenze sui criteri per riconoscere i componenti prodotti in Europa.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/20/ansastallo-in-ue-su-auto-e-made-in-europa-i-27-allultima-prova-dellanno_a1e030c8-5554-4f95-a7ad-3f043c810a24.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Ucraina, attesi colloqui tecnici a Bruxelles sulle garanzie di sicurezza",
+      "summary": "Secondo RaiNews, che cita un funzionario della NATO attraverso Reuters, l’Alleanza ospiterà questa settimana a Bruxelles incontri tecnici con i partner dell’Ucraina sulle possibili garanzie di sicurezza. L’annuncio riguarda i colloqui, non un accordo già raggiunto.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/amp/maratona/2026/12/guerra-russia-ucraina-zelensky-sfida-non-abbiamo-piu-linee-rosse-da-rispettare-1caea349-978d-4796-9eaa-11905411aa2c.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Leone XIV auspica che le tregue festive aprano la strada alla pace",
+      "summary": "All’Angelus di domenica il Papa ha espresso la speranza che le pause nei combattimenti tra Russia e Ucraina in occasione delle festività siano rispettate. Ha inoltre ricordato le vittime del naufragio al largo di Lampedusa.",
+      "source": "Sala Stampa della Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/12/20/1034/01911.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Solstizio alle 21:50, comincia l’inverno astronomico",
+      "summary": "Il solstizio di dicembre cade oggi alle ventuno e cinquanta in Italia, secondo l’Unione Astrofili Italiani. Nell’emisfero nord segna l’inizio dell’inverno astronomico e il periodo con meno ore di luce.",
+      "source": "Unione Astrofili Italiani",
+      "url": "https://occhialcielo.uai.it/2026/11/30/cielo-di-dicembre-2026/"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Dalla Luna all’eclissi, i temi scientifici attesi nel 2027",
+      "summary": "Una ricognizione di ANSA segnala le missioni lunari e la prossima eclissi solare tra gli appuntamenti scientifici del nuovo anno. L’eclissi offrirà un’occasione per osservare la parte più esterna dell’atmosfera del Sole.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/19/nuove-sorprese-dallia-e-la-luna-nella-scienza-del-2027-_856f9a77-0dff-450a-9673-0433ceb7b9e4.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Palazzo Madama il concerto di Natale dedicato a Bellini",
+      "summary": "Il presidente della Repubblica Sergio Mattarella ha assistito domenica al concerto di Natale del Senato. Riccardo Muti ha diretto l’Orchestra Giovanile Luigi Cherubini in una lezione-concerto dedicata alla musica di Vincenzo Bellini.",
+      "source": "Quirinale",
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-concerto-natale-senato"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Il Messiah di Händel in programma a San Bartolomeo",
+      "summary": "Il calendario degli eventi bergamaschi annuncia per le venti un concerto dedicato al Messiah di Georg Friedrich Händel nella chiesa dei Santi Bartolomeo e Stefano, in centro a Bergamo. L’appuntamento è in programma per lunedì 21 dicembre.",
+      "source": "Eventi Bergamo",
+      "url": "https://www.eventi.bergamo.it/evento/%F0%9F%8E%B8-the-messiah-concerto-chiesa-san-bartolomeo-bergamo-citta/"
+    },
+    {
+      "section": "Sport",
+      "title": "Novara supera il Volley Bergamo al tie-break",
+      "summary": "Domenica al PalaFacchetti di Treviglio, Novara ha battuto Bergamo per tre set a due. Le bergamasche erano avanti due set a uno; la squadra piemontese ha vinto il quarto e il quinto set, chiudendo il tie-break quindici a tredici.",
+      "source": "Lega Volley Femminile",
+      "url": "https://www.legavolleyfemminile.it/igor-vittoria-al-tie-break-in-casa-di-bergamo/"
+    },
+    {
+      "section": "Sport",
+      "title": "Imola e San Marino festeggiano il titolo di Kimi Antonelli",
+      "summary": "Sabato il campione del mondo di Formula Uno Andrea Kimi Antonelli ha incontrato i tifosi all’autodromo di Imola. La giornata di festeggiamenti si è conclusa al Multieventi Sport Domus di San Marino.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/da-imola-a-san-marino-bagno-di-folla-per-lantonelli-day_2f626818-3ccb-4464-a587-6e04913cd6b0.html"
     }
   ]
 }
