@@ -2,16 +2,212 @@
   "date": "2026-12-22",
   "day": "martedì",
   "dateLabel": "Martedì 22 dicembre 2026",
-  "updated": "ore 05:56",
-  "roman": "Da verificare.",
-  "franciscan": "Memoria propria non verificata.",
+  "updated": "ore 08:23",
+  "roman": "Feria propria del 22 dicembre, quarta settimana di Avvento. Colore liturgico viola. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Memoria propria francescana non verificata.",
   "items": [
     {
       "section": "In primo piano",
-      "title": "Manovra, ottenuta la fiducia alla Camera",
-      "summary": "Lunedì sera la Camera ha accordato la fiducia al governo con 216 voti favorevoli, 134 contrari e quattro astensioni. Il voto conclusivo sulla legge di bilancio è previsto per questa sera, prima del passaggio al Senato.",
+      "title": "Bilancio, la Camera accorda la fiducia al governo",
+      "summary": "Lunedì sera la Camera ha approvato la questione di fiducia sulla legge di bilancio con duecentosedici voti favorevoli, centotrentaquattro contrari e quattro astensioni. Il voto conclusivo sul testo è previsto per questa sera. La manovra dovrà poi essere esaminata dal Senato.",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_f64fc55e-b7bc-46b0-8542-eef7578f409c.html"
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_3e63335c-3d79-48d3-913b-20148185861d.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Piazzale Alpini, nuova gestione dal 2027",
+      "summary": "La Giunta comunale ha approvato gli indirizzi per la futura concessione della piazza e dell'Urban Center, da affidare a un unico gestore mediante gara pubblica. Il progetto prevede di trasferire altrove i concerti più grandi e di lasciare spazio a iniziative culturali e sportive di dimensioni contenute. La nuova concessione dovrebbe partire il primo giugno 2027, con piena operatività prevista nel 2028.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/piazzale-alpini-via-tensostrutture-e-grandi-concerti-non-cambiamo-strada-impulso-per-levoluzione/946130/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Confiscati un appartamento e un box in via XX Settembre",
+      "summary": "La Guardia di Finanza ha eseguito la confisca definitiva di un'abitazione e di un'autorimessa nel centro di Bergamo, per un valore complessivo superiore a un milione e trecentomila euro. I beni erano stati intestati fittiziamente a terzi. Il provvedimento si inserisce in un procedimento per violazioni tributarie e societarie.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/reati-tributari-e-societari-confiscata-unabitazione-di-200-metri-quadrati-con-box-in-via-xx-settembre/946138/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Centri ricreativi per gli anziani durante il Natale",
+      "summary": "Il Comune ripropone il servizio invernale per contrastare la solitudine durante le feste. Circa settanta persone sono coinvolte nelle attività dei centri di Monterosso e San Tomaso de' Calvi, dal ventuno dicembre al quattro gennaio. Il programma comprende laboratori, giochi, pasti in compagnia e un servizio di accompagnamento per chi ha difficoltà a spostarsi.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/solitudine-durante-le-feste-a-bergamo-torna-il-centro-ricreativo-invernale-per-70-anziani/946137/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Raccolta dei rifiuti, variazioni per le festività",
+      "summary": "Aprica modifica alcuni turni di raccolta in occasione del Natale, di Santo Stefano, del Capodanno e dell'Epifania. I servizi saranno anticipati o rinviati secondo la zona e il tipo di rifiuto, con recuperi dal ventitré dicembre all'otto gennaio. A Redona, per esempio, la raccolta di vetro, metalli e plastica prevista a Natale viene anticipata al ventitré dicembre. È opportuno consultare il calendario del proprio quartiere.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/bergamo-cambiano-i-calendari-della-raccolta-rifiuti-durante-le-festivita-tutte-le-variazioni/946278/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "La diocesi saluta don Vinicio Corti, originario di Seriate",
+      "summary": "È morto a settantanove anni don Vinicio Corti, sacerdote ordinato nel 1972. Originario di Seriate, nel corso del suo ministero aveva servito diverse comunità della diocesi bergamasca, dedicandosi alla vita parrocchiale e alle persone fragili.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/bergamo-addio-a-don-vinicio-corti-una-vita-dedicata-alla-comunita-e-ai-piu-fragili/946149/"
+    },
+    {
+      "section": "Lombardia",
+      "title": "Previsioni, verso un Natale più stabile",
+      "summary": "Secondo il Centro Meteo Lombardo, oggi sono attese nubi a tratti e possibili nebbie in pianura, senza precipitazioni significative. Da mercoledì è prevista una rimonta dell'alta pressione con condizioni più stabili durante il periodo natalizio e temperature in aumento in montagna. Si tratta di una previsione meteorologica, soggetta ad aggiornamenti.",
+      "source": "BergamoNews / Centro Meteo Lombardo",
+      "url": "https://www.bergamonews.it/2026/12/21/inizio-di-settimana-ancora-piovoso-poi-ci-attende-un-natale-sereno/946102/"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Mattarella richiama il valore del pluralismo informativo",
+      "summary": "Nel tradizionale scambio di auguri con le alte cariche dello Stato, il presidente Sergio Mattarella ha ricordato il valore costituzionale dell'autonomia delle realtà sociali e della libertà dei mezzi d'informazione. Ha sollecitato inoltre l'adeguamento della normativa italiana al regolamento europeo sulla libertà dei media e misure per contrastare la disinformazione.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/politica/2026/12/21/mattarella-informazione-e-bene-comune-va-garantita-anche-contro-le-fake-news_ba076749-aed8-467b-8b5b-60f205975623.html"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Sport e disabilità intellettiva, risorse previste nella manovra",
+      "summary": "La ministra per le Disabilità, Alessandra Locatelli, ha annunciato che nel provvedimento di bilancio sono previsti due milioni e centomila euro destinati a iniziative sportive per le persone con disabilità intellettiva, attraverso il Comitato italiano paralimpico. La misura resta subordinata all'approvazione definitiva della legge di bilancio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/manovra-locatelli-21-milioni-per-lo-sport-per-le-persone-con-disabilita_5a2b069b-cc55-4dd3-9f19-5852882f58e1.html"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Rinnovata la vetrina online dei prodotti del lavoro carcerario",
+      "summary": "Il Ministero della Giustizia ha rinnovato Arenula Settanta, lo spazio digitale che presenta le produzioni realizzate all'interno degli istituti penitenziari. Tra i beni proposti figurano prodotti alimentari e borse ottenute da materiali recuperati. L'iniziativa rende conoscibili le attività lavorative e formative delle persone detenute.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/da-cotti-in-fragranza-a-dolci-evasioni-o-borseggi-online-i-prodotti-dei-detenuti_3cc12223-3960-4040-95ef-d6a1b851069a.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Confindustria segnala un rallentamento dell'economia italiana",
+      "summary": "Il Centro studi di Confindustria ha descritto una congiuntura debole, caratterizzata dall'aumento dei prezzi energetici, dall'inflazione e dai tassi di interesse. Il prodotto interno lordo è cresciuto dello zero virgola uno per cento nel terzo trimestre; le prospettive per gli ultimi tre mesi dell'anno restano contenute. Secondo l'analisi, le difficoltà gravano sui consumi e sulle imprese.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/confindustria-inflazione-alta-e-tassi-in-rialzo-economia-quasi-ferma_5bb420e1-7bf1-4e7f-bf40-d1c93f698382.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Italian Sea Group, il tribunale respinge la sospensiva",
+      "summary": "Il Tribunale di Firenze ha respinto la richiesta di sospensione avanzata da Sanlorenzo. La procedura di assegnazione di Italian Sea Group a Sri Global, per duecentoventi milioni di euro, può quindi proseguire. La firma è attesa per il ventitré dicembre; eventuali ulteriori sviluppi giudiziari restano da verificare.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/sito/notizie/economia/blu_economy/2026/12/21/italian-sea-group-va-a-sri.-il-tribunale-stoppa-sanlorenzo_0c2b64ee-5f41-45ef-ad04-7a25ddc43502.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Ucraina, nuovi danni alle infrastrutture civili",
+      "summary": "RaiNews riferisce di un'intensificazione delle operazioni militari russe contro l'Ucraina, con danni ad abitazioni e strutture civili. Sono segnalate vittime e si mantiene elevata la tensione internazionale, anche per gli avvenimenti nel Mar Nero. Il quadro sul terreno resta in evoluzione.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/video/2026/12/russia-intensifica-attacchi-contro-ucraina-colpite-abitazioni-a-zaporizhzhia-e-kharkiv-d44d14a1-cbf6-4983-bfd5-a7bac7925069.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Trump ed Eisenkot, al centro del confronto previsto oggi il dossier iraniano",
+      "summary": "Il primo ministro israeliano Gadi Eisenkot ha indicato l'Iran come principale argomento del colloquio programmato con il presidente degli Stati Uniti Donald Trump. Fra gli obiettivi dichiarati dal governo israeliano vi è impedire che Teheran acquisisca armi nucleari. Al momento della chiusura dell'edizione l'incontro è ancora in programma.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/eisenkot-con-trump-primo-tema-allordine-del-giorno-e-liran_e956e39f-4430-4840-8976-20134101720d.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Il ministro degli Esteri francese entra a Gaza",
+      "summary": "Il ventuno dicembre il ministro francese Jean-Noël Barrot ha effettuato una breve visita nella Striscia di Gaza. Secondo ANSAmed, è il primo responsabile della diplomazia di un Paese straniero a entrare nel territorio dall'inizio della guerra nell'ottobre 2023.",
+      "source": "ANSAmed",
+      "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/nazioni/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-blocco-imposto-dal-governo-netanyahu_c2139aae-7a36-4a4b-b40f-d45a47555628.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Nazioni Unite, proposta Catherine Pollard per la guida ad interim",
+      "summary": "Il Consiglio di sicurezza delle Nazioni Unite ha raccomandato Catherine Pollard per svolgere temporaneamente le funzioni di segretaria generale dal primo gennaio al ventotto febbraio 2027. La decisione dovrà essere adottata dall'Assemblea generale.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/il-consiglio-di-sicurezza-dice-si-a-pollard-segretaria-generale-onu-ad-interim_b100f236-ab77-4ac9-b30e-c9d49120faeb.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Bruxelles contesta le nuove restrizioni americane sui semiconduttori",
+      "summary": "I vertici delle istituzioni europee hanno espresso preoccupazione per l'approvazione al Congresso statunitense del Match Act, che riguarda i controlli sulle esportazioni di tecnologie avanzate per l'intelligenza artificiale. L'Unione europea contesta i possibili effetti extraterritoriali e auspica un confronto con Washington prima dell'applicazione delle misure.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/topnews/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_00c3bd72-832d-4a04-b8d1-d2064144ff2f.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Tumori al seno in fase iniziale, nuovi risultati sulla crioablazione",
+      "summary": "Uno studio clinico presentato al congresso della Società radiologica del Nord America e ripreso dalla Società italiana di radiologia medica ha esaminato la crioablazione per alcune forme di tumore mammario. La sperimentazione, su oltre centosessanta donne, ha rilevato risultati favorevoli nel gruppo trattato dopo circa sette mesi. Occorrono però osservazioni più lunghe, fino a cinque anni, per valutare l'efficacia duratura. Non si tratta di una sostituzione generalizzata della chirurgia.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/crioablazione-il-freddo-come-alternativa-al-bisturi-per-i-tumori-al-seno_a603715f-f26b-41d1-907a-c3fa4a492fb2.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Farfalle, osservata la formazione dei colori iridescenti",
+      "summary": "Una ricerca sulla farfalla Parides sesostris ha osservato lo sviluppo delle strutture microscopiche che producono le colorazioni delle ali durante la metamorfosi. Il colore dipende dalla geometria delle strutture e dal modo in cui interagiscono con la luce, non soltanto dalla presenza di pigmenti. Le osservazioni sono state possibili direttamente nelle crisalidi vive.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/21/la-nascita-dei-brillanti-colori-delle-farfalle-vista-in-tempo-reale_54747f43-a2a0-4cfb-9516-b63c6c8ed0a1.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Solstizio, comincia l'inverno astronomico",
+      "summary": "Il solstizio di dicembre è avvenuto ieri sera alle ventuno e cinquanta. Nell'emisfero settentrionale segna l'avvio dell'inverno astronomico e il periodo dell'anno con meno ore di luce. La durata del giorno varia secondo la latitudine; a Roma è di circa nove ore e mezza. Da questo periodo le giornate tornano progressivamente ad allungarsi.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Antitrust, istruttorie sugli abbonamenti Google e Microsoft",
+      "summary": "L'Autorità garante della concorrenza e del mercato ha aperto due procedimenti sulle possibili modifiche unilaterali dei servizi digitali. Per Google l'esame riguarda le informazioni e i limiti di utilizzo dell'assistente Gemini; per Microsoft riguarda gli abbonamenti Xbox Game Pass e i limiti di gioco attraverso il cloud. L'apertura delle istruttorie non equivale all'accertamento di una violazione.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_144d0e90-88f3-4591-9cfd-a05b60739517.html"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "SpaceX, nuovo volo di prova di Starship",
+      "summary": "È stato lanciato il sedicesimo volo sperimentale di Starship, il sistema spaziale sviluppato da SpaceX. Il programma riprende parte degli obiettivi del test precedente, fra cui il rilascio di satelliti e prove di recupero degli elementi del veicolo. La notizia consultata conferma il lancio, non il conseguimento di tutti gli obiettivi.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/lanciato-lo-starship-di-musk_ccdcb1a4-a1e2-4106-aeac-b595765b48d7.html"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "UniBg OnAir, programmazione speciale durante le feste",
+      "summary": "La radio dell'Università di Bergamo propone oggi alle venti uno speciale musicale dedicato a un album natalizio di Ditonellapiaga e TonyPitony. Da mercoledì ventitré dicembre dovrebbe inoltre essere disponibile una puntata dedicata alla fiducia, con approfondimenti su disinformazione, algoritmi e intelligenza artificiale, registrata durante la manifestazione BergamoScienza.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/21/sotto-lalbero-tante-sorprese-firmate-unibg-onair/945757/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Saqqara nuove testimonianze della famiglia di Ramses secondo",
+      "summary": "Gli archeologi hanno individuato in Egitto ambienti funerari e sarcofagi in granito rosso associati al principe Khaemwaset, figlio di Ramses secondo, e a sua madre Isetnofret. La scoperta contribuisce alla conoscenza della famiglia reale e degli spazi funerari di Saqqara. Le ricerche archeologiche sulle sepolture proseguono.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/a-saqqara-scoperte-tracce-del-principe-mago-primo-egittologo-della-storia_f5faf494-3d79-4ba9-a58c-64683bd65b05.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta, asta solidale delle maglie natalizie",
+      "summary": "L'Atalanta ha annunciato un'asta benefica delle maglie della partita natalizia del venti dicembre contro il Napoli. Il calendario pubblicato dal club indica la conclusione l'undici gennaio. Il ricavato è destinato all'associazione Amici della Pediatria, che opera a sostegno dei bambini e delle famiglie dell'ospedale Papa Giovanni ventitreesimo di Bergamo.",
+      "source": "Atalanta BC",
+      "url": "https://www.atalanta.it/news/atalanta-napoli-la-partita-di-natale-2026"
+    },
+    {
+      "section": "Sport",
+      "title": "Neymar prolunga il contratto con il Santos",
+      "summary": "Il club brasiliano ha annunciato il rinnovo dell'attaccante Neymar fino al trentuno dicembre 2027. Il Santos tornerà nella prossima stagione a disputare la Coppa Libertadores, il principale torneo di calcio per club del Sudamerica.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/topnews/2026/12/22/neymar-rinnova-il-suo-contratto-con-il-santos-fino-al-2027_eda0d738-0f03-4c1f-97bc-940fbbebd9d9.html"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Piazza Affari chiude sopra cinquantamila punti",
+      "summary": "Nella seduta di lunedì l'indice principale della Borsa italiana, il FTSE MIB, è salito dell'uno virgola tredici per cento, raggiungendo cinquantamilatrecentotrentasei punti. Il dato si riferisce alla chiusura del ventuno dicembre e non alle quotazioni della seduta odierna.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-chiude-positiva-113_ee30b3c3-75c0-4a34-a075-2c6c16b36412.html"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Lo spread italiano sale a centouno punti",
+      "summary": "Il differenziale di rendimento fra i titoli di Stato italiani e tedeschi a dieci anni ha chiuso lunedì a centouno punti base, contro i cento della rilevazione precedente. Il rendimento del titolo italiano è salito al quattro virgola ventuno per cento, dal quattro virgola diciotto per cento.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/topnews/2026/12/21/lo-spread-btp-bund-chiude-in-aumento-a-101-punti_57c6bbaa-790d-46af-936b-9cfdab06f125.html"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Gli appuntamenti istituzionali, economici e sportivi di oggi",
+      "summary": "In mattinata è previsto alla Camera il seguito dell'esame della legge di bilancio. Il presidente Mattarella rivolgerà gli auguri ai militari impegnati all'estero mediante collegamento video. Sono attesi i dati dell'Istituto nazionale di statistica sui prezzi alla produzione e, alle diciassette e trenta, il Consiglio dei ministri. A Milano è in programma alle ventuno la finale della Supercoppa italiana fra Inter e Lazio. Tutti gli appuntamenti sono indicati come programmati.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/cronaca/2026/12/21/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
     }
   ]
 }
