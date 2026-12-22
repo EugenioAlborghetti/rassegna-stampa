@@ -3,7 +3,7 @@ const S = ['Tutte', 'In primo piano', 'Bergamo città', 'Provincia di Bergamo', 
   'Economia, lavoro, imprese, fisco e pensioni', 'Mondo e geopolitica', 'Europa e Unione europea',
   'Scienza, medicina e salute pubblica', 'Tecnologia, intelligenza artificiale, digitale e cybersecurity',
   'Scuola, università, formazione e lavoro educativo', 'Ambiente, clima, energia e trasporti',
-  'Cultura, libri, spettacolo e società', 'Sport', 'Mercati e finanza'];
+  'Cultura, libri, spettacolo e società', 'Sport', 'Mercati e finanza', 'Agenda della giornata', "Ultim'ora"];
 const $ = x => document.getElementById(x);
 const key = d => 'rassegna:' + d;
 let ed = null, sec = 'Tutte', q = '', queue = [], qi = 0, paused = false;
@@ -154,39 +154,48 @@ function missing(message) {
   $('retry').disabled = selectedDate > today();
   $('status').textContent = message;
 }
-async function load(d, force = false) {
+async function load(d) {
   if (!validDate(d)) { $('status').textContent = 'Scegli una data valida.'; return; }
-  const id = begin(d);
+  const id = begin(d), currentController = controller;
   ed = null;
   $('news').innerHTML = '';
   $('status').textContent = 'Caricamento dell’edizione…';
-  let value = !force && localGet(d);
-  if (!value && !force) value = window.ARCHIVE_DATA?.[d] || (window.INITIAL_DATA?.date === d ? window.INITIAL_DATA : null);
-  // Refresh reconstructions created by the older engine, which lacked publication-day evidence.
-  const outdated = value?.generated && value.items.some(item => item.publishedDate !== d) ? value : null;
-  if (outdated) value = null;
-  if (value) { ed = value; localSaved = localPut(value); render(); return; }
+  // Saved editions are an offline fallback, not a substitute for checking the published revision.
+  const cached = localGet(d) || window.ARCHIVE_DATA?.[d] ||
+    (window.INITIAL_DATA?.date === d ? window.INITIAL_DATA : null);
+  const fallback = cached?.date === d && cached.items?.length ? cached : null;
+  if (fallback) {
+    ed = fallback;
+    localSaved = localPut(fallback);
+    render();
+    $('status').textContent = 'Verifica dell’ultima edizione pubblicata…';
+  }
+  const timeout = setTimeout(() => currentController.abort(), 15000);
   try {
-    const response = await fetch('/api/edition?date=' + encodeURIComponent(d), {cache: 'no-store', signal: controller.signal});
-    value = await response.json();
+    const response = await fetch('/api/edition?date=' + encodeURIComponent(d), {cache: 'no-store', signal: currentController.signal});
+    const value = await response.json();
     if (id !== requestId) return;
     if (!response.ok) {
-      if (response.status === 404 && d === today()) {
-        if (outdated) {ed = outdated; localSaved = true; render();}
-        return rebuild(d);
-      }
+      if (response.status === 404 && d === today() && !fallback) return rebuild(d);
       throw Error(value.error || 'Servizio temporaneamente non disponibile.');
     }
-    if (value.date !== d || !value.items?.length) throw Error('L’edizione ricevuta non corrisponde alla data scelta.');
-    ed = value; localSaved = localPut(value); render();
+    if (value.date !== d || !Array.isArray(value.items) || !value.items.length) throw Error('L’edizione ricevuta non corrisponde alla data scelta.');
+    ed = value;
+    localSaved = localPut(value);
+    render();
   } catch (error) {
     if (id !== requestId) return;
-    if (outdated) {
-      ed = outdated; localSaved = true; render();
-      $('status').textContent = 'Edizione precedente conservata. Per aggiornarla premi Ricostruisci e registra.';
+    if (fallback) {
+      ed = fallback;
+      localSaved = true;
+      render();
+      $('status').textContent = 'Copia salvata: impossibile verificare l’ultima pubblicazione. Riapri la data quando sei online.';
       return;
     }
-    missing(error instanceof Error ? error.message : String(error));
+    missing(error?.name === 'AbortError' ? 'Verifica dell’edizione scaduta. Riprova.' :
+      error instanceof Error ? error.message : String(error));
+  } finally {
+    clearTimeout(timeout);
   }
 }
 async function rebuild(d = selectedDate) {
