@@ -2,16 +2,205 @@
   "date": "2026-12-25",
   "day": "venerdì",
   "dateLabel": "Venerdì 25 dicembre 2026",
-  "updated": "ore 06:02",
-  "roman": "Natale del Signore, solennità.",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:16",
+  "roman": "Natale del Signore, solennità; colore liturgico bianco. Messa nella notte: Is 9,1–6; Sal 95 (96); Tt 2,11–14; Lc 2,1–14. Messa dell’aurora: Is 62,11–12; Sal 96 (97); Tt 3,4–7; Lc 2,15–20. Messa del giorno: Is 52,7–10; Sal 97 (98); Eb 1,1–6; Gv 1,1–18 (forma breve: 1,1–5.9–14). Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Natale del Signore, solennità, bianco; tre forme della Messa come nel rito romano, secondo il Calendrier franciscain 2026–2027 per Francia e Belgio, pagina 12. Proprio locale bergamasco non verificato.",
   "items": [
+    {
+      "section": "In primo piano",
+      "title": "Natale, Leone XIV invita a costruire la pace attraverso la fraternità",
+      "summary": "Nella basilica di San Pietro, Leone XIV ha celebrato la Messa della notte. Ha collegato la nascita di Gesù alla speranza di superare le divisioni e le ingiustizie, invitando i fedeli alla condivisione e al servizio di chi soffre.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/articoli/2026/12/il-messaggio-di-papa-leone-xiv-a-natale-non-siamo-piu-soli-cristo-e-in-mezzo-a-noi-74da7fbf-f722-45e4-a6cb-fb1ec475f0ce.html"
+    },
+    {
+      "section": "In primo piano",
+      "title": "Tregua natalizia in Ucraina: segnali di tenuta, ma accuse reciproche",
+      "summary": "Donald Trump riferisce di aver parlato con Vladimir Putin e Volodymyr Zelensky. Entrambi i presidenti descrivono una situazione relativamente calma, pur denunciando violazioni. Il cessate il fuoco temporaneo non equivale ancora a un accordo di pace definitivo.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "All’Urban Center la Vigilia dedicata a chi vive in difficoltà",
+      "summary": "Centinaia di persone hanno partecipato alla celebrazione della Caritas nella zona della stazione. Le offerte sono state destinate ai servizi per le persone accolte nei dormitori cittadini, mentre il direttore don Roberto Trussardi ha richiamato l’attenzione sulle condizioni di chi è più fragile.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/natale-pienone-allurban-center-non-distogliamo-lo-sguardo-da-chi-ha-bisogno-o_4022154_11/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Una pedalata in città porta doni e solidarietà",
+      "summary": "Oltre duecento persone hanno preso parte alla sedicesima Pedalata di Babbo Natale, promossa dall’associazione Aribi. Tra le tappe della manifestazione benefica l’ospedale Papa Giovanni Ventitreesimo e la Fondazione Carisma, dove si è tenuto anche un intrattenimento musicale.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/bergamo-citta/in-duecento-alla-pedalata-di-babbo-natale-allinsegna-della-solidarieta-o_4022118_11/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "I campanari portano gli auguri anche a chi è ricoverato",
+      "summary": "Il Gruppo Campanari Città di Bergamo ha percorso la città con il proprio autocarro attrezzato con quattordici campane. La trentasettesima edizione del concerto itinerante della Vigilia ha raggiunto, tra gli altri luoghi, il Papa Giovanni e la Casa di cura San Francesco.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/bergamo-gli-auguri-in-musica-dei-campanari-concerti-anche-per-gli-ammalati-f-o_4022153_11/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Tre carrozzine donate ai reparti del Papa Giovanni",
+      "summary": "L’associazione Ecmo per la vita ha visitato i reparti di cardiochirurgia e terapia intensiva pediatrica durante la Vigilia. La donazione di tre carrozzine dedicate ai pazienti trapiantati accompagna l’attività di sostegno svolta dall’associazione per i ricoverati e le loro famiglie.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/bergamo-citta/babbo-natale-in-corsia-ecmo-per-la-vita-dona-tre-carrozzine-per-i-trapiantati-o_4022138_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Natale mite, possibile peggioramento verso fine anno",
+      "summary": "Secondo le previsioni di 3Bmeteo riportate da BergamoNews, le temperature delle festività potrebbero restare sopra la media stagionale. Da domenica ventisette è previsto un indebolimento dell’alta pressione, con possibile ritorno delle precipitazioni attorno al ventinove e trenta dicembre.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/24/natale-mite-a-bergamo-poi-torna-il-maltempo-pioggia-e-neve-in-arrivo-a-fine-anno/946821/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Nuovo supermercato a Urgnano, quindici persone impiegate",
+      "summary": "In via Provinciale ha aperto il primo punto vendita MD del Comune, all’interno di locali commerciali rinnovati in tre mesi. Il negozio, gestito da Future Services, occupa quindici dipendenti con un’età media di venticinque anni. La superficie destinata alle vendite è di novecento metri quadrati.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/24/urgnano-apre-il-nuovo-md-leta-media-dei-dipendenti-e-di-25-anni/946664/"
+    },
     {
       "section": "Italia - Politica e istituzioni",
       "title": "Consiglio dei ministri, riunione prevista il 29 dicembre",
       "summary": "Il governo si riunirà martedì alle undici e trenta. È atteso un decreto per prorogare al 2027 l'autorizzazione agli aiuti militari all'Ucraina, che scade a fine anno. Il provvedimento non è ancora approvato.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Pranzi di Natale della Comunità di Sant’Egidio",
+      "summary": "La Comunità di Sant’Egidio ha annunciato iniziative per accogliere circa ottantamila persone in Italia e duecentocinquantamila nel mondo. I convivi sono rivolti in particolare a persone senza dimora, anziani soli, famiglie in difficoltà e rifugiati. I numeri indicano la partecipazione attesa, non il consuntivo.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/cronaca/2026/12/23/80mila-persone-in-italia-e-250mila-nel-mondo-per-il-pranzo-di-natale-di-s.-egidio_597d89ae-ec76-419b-add5-a30e3765fea9.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Stellantis: confronto sul futuro degli addetti temporanei di Mirafiori",
+      "summary": "Il ministro Adolfo Urso e il responsabile europeo di Stellantis Emanuele Cappellano hanno discusso le prospettive produttive italiane. L’azienda ha promesso collaborazione per cercare nuove sistemazioni lavorative agli addetti temporanei di Mirafiori. È previsto un ulteriore incontro prima del tavolo automotive del ventidue gennaio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/canale_motori/notizie/mondo_motori/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_47b2776f-d732-45f3-a4c9-92f76c862c76.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Cenone e pranzo di Natale, l’Adusbef stima rincari per cento milioni",
+      "summary": "L’associazione dei consumatori valuta in circa cento milioni di euro il maggior costo complessivo dei pasti natalizi rispetto al passato, a fronte di consumi che stima superiori a tre miliardi. Il dato è una valutazione dell’associazione, non un bilancio definitivo della spesa effettiva delle famiglie.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/adusbef-su-cenone-vigilia-e-pranzo-di-natale-stangata-da-100-milioni-di-euro_4a62bcf7-e283-4834-a85e-d2531b04c786.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Argentina, depositi privati in dollari ai massimi dal 2001",
+      "summary": "Secondo dati della banca centrale riportati da ANSA, i depositi del settore privato in dollari hanno oltrepassato quarantacinque miliardi. Da fine 2025 la crescita supera il ventidue per cento. Nel mese di dicembre l’incremento è stato favorito anche dalla conversione di una parte delle gratifiche salariali in valuta statunitense.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/argentina-depositi-privati-in-dollari-superano-i-45-miliardi-un-record-dal-2001_51c37f72-e555-414b-9207-5d9bd6786eef.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "A Betlemme tornano i pellegrini per il Natale",
+      "summary": "Nella piazza della Mangiatoia si sono radunati numerosi fedeli per le celebrazioni natalizie guidate dal cardinale Pierbattista Pizzaballa. RaiNews riferisce che la riapertura di alcuni accessi e il rilascio di permessi hanno consentito una maggiore partecipazione rispetto ai due anni precedenti.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/articoli/2026/12/il-natale-a-betlemme-aperti-i-chekpoint-a-gerusalemme-in-migliaia-alla-celebrazione-di-pizzaballa-e405ad8d-86b7-4e99-8b34-07e87bea4227.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Maltempo negli Stati Uniti, disagi pesanti per chi viaggia",
+      "summary": "Nel pomeriggio della Vigilia la costa orientale statunitense è stata interessata da vento intenso e piogge. ANSA riferisce quasi cinquecento cancellazioni di voli e oltre tremila ritardi. L’ondata ha causato inoltre interruzioni elettriche e problemi alla circolazione stradale. Il bilancio resta legato all’evoluzione del maltempo.",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/topnews/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_80f29ccd-db60-4c8d-8977-55b03eb61fcb.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Spagna: Sánchez saluta per l’ultima volta le missioni all’estero da premier",
+      "summary": "Il presidente del governo uscente ha rivolto in videoconferenza gli auguri alle unità spagnole impegnate all’estero. Ha ringraziato anche chi ha sostenuto le operazioni di soccorso durante le emergenze dell’anno, congedandosi da una tradizione natalizia che ha seguito per otto anni.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_e5bba58a-aeba-4a1a-bbde-d9ac0dc0239f.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Tumore del pancreas: studiato il meccanismo del dolore nei nervi",
+      "summary": "Un gruppo coordinato dall’Università di Firenze ha individuato un meccanismo con cui la pressione della crescita tumorale attiva segnali dolorosi attraverso le cellule che rivestono le fibre nervose. Lo studio, pubblicato su Nature Neuroscience, comprende esperimenti animali e analisi di campioni di pazienti. Non costituisce una nuova terapia clinica già disponibile.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/21/tumore-pancreas-cosi-nasce-dolore-quando-cellule-cancerose-invadono-nervi_d18d496c-2035-4843-be0c-74854aad8bed.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Cile, controlli sulle lattughe coltivate con acque del Mapocho",
+      "summary": "Le autorità sanitarie hanno disposto precauzioni dopo il riscontro di rame oltre soglia in uno dei dodici campioni analizzati. Non è stato stabilito se l’origine sia l’acqua o il suolo. Proseguono le verifiche nel contesto dell’emergenza ambientale legata alla contaminazione del fiume.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/cile-allarme-per-lattughe-irrigate-con-acque-del-mapocho-dopo_cbbd20dd-23fd-44bc-84b4-8e2345fedcd0.html"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Paesi Bassi, stop provvisorio alla vendita degli occhiali intelligenti di Meta",
+      "summary": "Un tribunale olandese ha ordinato la sospensione delle vendite nel Paese, ritenendo insufficienti le garanzie per la riservatezza delle persone filmate. Meta contesta la decisione e difende la conformità dei dispositivi al regolamento europeo sulla protezione dei dati. Il provvedimento riguarda i Paesi Bassi ed è provvisorio.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html"
+    },
+    {
+      "section": "Scuola, università, formazione e lavoro educativo",
+      "title": "Educazione finanziaria, percorsi avviati in sette scuole superiori su dieci",
+      "summary": "Teleborsa riprende il primo rapporto del Comitato per l’educazione finanziaria, presentato nel dicembre 2025: il settantuno virgola tre per cento delle scuole secondarie superiori aveva avviato percorsi nell’educazione civica. Nel 2026 si sono aggiunti un protocollo tra Consob e Ministero dell’Istruzione e nuove iniziative per la formazione finanziaria.",
+      "source": "Teleborsa",
+      "url": "https://teleborsa.ansa.it/notiziario/economia/educazione-finanziaria-in-7-scuole-superiori-su-10-la-formazione-punta-sui-comportamenti/"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Comunità energetiche rinnovabili, firmato un decreto per semplificare gli incentivi",
+      "summary": "Il ministero dell’Ambiente ha firmato un provvedimento che consentirà di presentare la domanda di tariffa incentivante dopo la comunicazione di fine lavori, invece di attendere l’attivazione dell’impianto. L’entrata in esercizio dovrà avvenire entro ventiquattro mesi. Il decreto deve ancora seguire i passaggi di controllo e pubblicazione previsti.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/comunita-energetiche-semplificato-laccesso-agli-incentivi_6cb8e530-be5d-46b3-9c39-104dbdfadf3c.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Un pesce tropicale segnalato per la prima volta nel Mediterraneo",
+      "summary": "Al largo di Pizzo Calabro è stato catturato un esemplare di pesce balestra maculato, specie normalmente presente in mari tropicali e subtropicali. Il ritrovamento, segnalato dall’Istituto superiore per la protezione e la ricerca ambientale, offre nuovi elementi allo studio delle trasformazioni degli ecosistemi marini.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/ansa2030/notizie/green_blue/2026/12/24/pescato-in-calabria-un-pesce-tropicale-mai-trovato-prima-nel-mediterraneo_41d3153c-248c-490e-888c-01e70a438336.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Natale senza autobus, tram e funicolari di ATB e TEB",
+      "summary": "Le aziende di trasporto bergamasche hanno annunciato la sospensione dell’intero servizio il venticinque dicembre. Per Santo Stefano è previsto il servizio festivo; nel periodo delle vacanze scolastiche restano in vigore modifiche agli orari ordinari. Per i viaggi dei prossimi giorni è utile consultare il comunicato delle aziende.",
+      "source": "ATB e TEB",
+      "url": "https://atb.bergamo.it/comunicati-stampa/atb-e-teb-da-mercoledi-23-dicembre-in-vigore-gli-orari-natalizi"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "A Gandino la mostra dedicata a Simeone",
+      "summary": "Il Museo dei Presepi ospita fino al ventotto febbraio una mostra che mette in relazione la Natività e la Passione attraverso la profezia di Simeone. Secondo il Comune, l’esposizione è aperta nei fine settimana e nei festivi dalle quattordici alle diciannove, con ultimo ingresso alle diciotto.",
+      "source": "Comune di Gandino",
+      "url": "https://www.comune.gandino.bg.it/index.php/it/eventi/simeone-tra-la-culla-e-la-croce"
+    },
+    {
+      "section": "Sport",
+      "title": "A Santo Stefano torna il Xmas Match del Volley Bergamo",
+      "summary": "Il club bergamasco ha programmato per sabato ventisei la sfida casalinga contro Busto Arsizio alla ChorusLife Arena. Sarà l’ultima partita interna dell’anno solare per la squadra nel campionato di Serie A1.",
+      "source": "ChorusLife Volley Bergamo",
+      "url": "https://www.volleybergamo1991.it/quattro-sfide-alla-choruslife-arena-il-grande-volley-torna-a-bergamo/"
+    },
+    {
+      "section": "Sport",
+      "title": "Il basket americano gioca anche a Natale",
+      "summary": "Il programma NBA comprende cinque incontri. New York ospiterà San Antonio nella prima partita; il calendario propone anche il ritorno di LeBron James a Los Angeles.",
+      "source": "NBA",
+      "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Natale e Santo Stefano in città: concerti, danza e mercatini",
+      "summary": "Nel programma del fine settimana bergamasco figurano il balletto Lo Schiaccianoci al Teatro Donizetti sabato e il concerto natalizio de I Piccoli Musici al Teatro Sociale domenica. Continuano inoltre le proposte dei villaggi natalizi e degli spazi di pattinaggio; consultare gli orari dei singoli eventi.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/25/lo-schiaccianoci-mercatini-raffaella-carra-show-i-piccoli-musici-e-pattini-natale-in-citta/939709/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Annullato il tour dei presepi in Val Seriana del 26 dicembre",
+      "summary": "Promoserio segnala l’annullamento del percorso organizzato per Santo Stefano. L’annullamento riguarda quel tour, non tutte le mostre dei presepi della valle, alcune delle quali dispongono di programmi autonomi.",
+      "source": "Promoserio",
+      "url": "https://www.valseriana.eu/eventi/tour-dei-presepi-in-valseriana/"
     }
   ]
 }
