@@ -2,16 +2,212 @@
   "date": "2026-12-30",
   "day": "mercoledì",
   "dateLabel": "Mercoledì 30 dicembre 2026",
-  "updated": "ore 06:03",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:19",
+  "roman": "Sesto giorno fra l’ottava di Natale, colore bianco. Prima lettura: 1Gv 2,12–17. Salmo 95 (96). Vangelo: Lc 2,36–40. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Sesto giorno fra l’ottava di Natale, bianco, secondo l’Ordo francescano francofono. Non verificato un proprio locale bergamasco.",
   "items": [
+    {
+      "section": "In primo piano",
+      "title": "Manovra 2027, via libera definitivo del Senato",
+      "summary": "Il Senato ha approvato in via definitiva la manovra per il 2027 con 107 voti favorevoli e 60 contrari, dopo la fiducia al governo ottenuta con 112 sì e 66 no. Il testo, del valore di circa 26 miliardi, conclude l'iter parlamentare; la promulgazione e pubblicazione in Gazzetta Ufficiale non risultano ancora verificate.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/articoli/ultimora/manovra-via-libera-definitivo-dal-senato-09bc7f8f-9697-4cda-aab4-db6a69c72ee2.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Cuba, il raid statunitense discusso al Consiglio di sicurezza",
+      "summary": "Nella seduta del Consiglio di sicurezza delle Nazioni Unite del 29 dicembre, Francia e Regno Unito non hanno sostenuto l'intervento statunitense; la Russia e la Cina lo hanno condannato. Il segretario generale António Guterres ha chiesto dialogo e rispetto del diritto internazionale. Non risulta adottata una risoluzione.",
+      "source": "Reuters – Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Attacchi russi nella regione di Kiev, bilancio provvisorio",
+      "summary": "Le autorità e i media locali riferiscono di una persona morta nella regione della capitale e quattro feriti, tre dei quali a Kiev. Si tratta di un bilancio provvisorio; sono segnalate anche interruzioni dell'energia elettrica.",
+      "source": "Italpress",
+      "url": "https://www.italpress.com/guerra-russia-ucraina-aggiornamenti-notizie-oggi-30-dicembre-2026/"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Spagna, voto di investitura per Feijóo previsto il 12 e 13 gennaio",
+      "summary": "Re Felipe VI ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare il nuovo governo. Il dibattito di investitura è fissato al 12 e 13 gennaio. Il partito ha 132 seggi e prosegue la trattativa con Vox, che ne ha 52; la maggioranza assoluta è 176. Il voto deve ancora svolgersi.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/fissato-per-il-12-e-13-gennaio-il-voto-di-fiducia-per-feijoo_13306735-5fe1-41bc-8bf2-9bd48c3993e1.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Bilancio pluriennale UE, negoziati rinviati",
+      "summary": "Il negoziato sulle risorse europee a lungo termine resta aperto. Euronews esamina le possibili conseguenze dei ritardi anche sul sostegno a Kiev.",
+      "source": "Euronews",
+      "url": "https://it.euronews.com/2026/12/29/bilancio-ue-rinvio-dei-negoziati-puo-danneggiare-kiev-a-marzo-loccasione-per-giorgia-melon"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Il Consiglio dei ministri approva il decreto sugli aiuti all’Ucraina",
+      "summary": "Il testo estende fino al 31 dicembre 2027 l’autorizzazione al sostegno, in coerenza con gli atti di indirizzo parlamentari. L’approvazione del governo non è un nuovo invio di aiuti.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_510d2be0-2ea7-472b-b170-2b99baaf8c04.html"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Roma, indagini dopo la sparatoria a Tor Bella Monaca",
+      "summary": "Una persona è morta e un’altra è rimasta ferita nell’episodio del 29 dicembre. Gli investigatori devono ancora accertarne la dinamica.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_4a3f4384-22d5-41c8-854f-d400fbb46e65.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Capodanno, previsto un calo delle temperature",
+      "summary": "Le previsioni nazionali indicano l’arrivo di aria più fredda intorno a Capodanno, con neve in alcune zone. Quadro previsionale, non una conferma di precipitazioni in singoli comuni.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/a-capodanno-calo-termico-e-neve-con-larrivo-del-fronte-islandese_1755016c-c86f-4b1d-8b11-d971d19098f5.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Via Pitentino, restrizioni per il cantiere della nuova GAMeC",
+      "summary": "Il calendario dei cantieri indica limitazioni fino alle 17:00 del 30 dicembre, ora italiana. Consultare l’avviso prima di partire.",
+      "source": "Bergamo2030",
+      "url": "https://bergamo2030.it/cantiere/galleria-arte-moderna-contemporanea/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "ATB e TEB, gli orari delle festività restano in vigore",
+      "summary": "Il programma natalizio resta valido fino al 6 gennaio incluso. Il 1° e il 6 gennaio si applica l’orario festivo.",
+      "source": "ATB e TEB",
+      "url": "https://atb.bergamo.it/comunicati-stampa/atb-e-teb-da-mercoledi-23-dicembre-in-vigore-gli-orari-natalizi"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Presidio in città per Cuba",
+      "summary": "Il 29 dicembre una manifestazione a Bergamo ha espresso solidarietà a Cuba e contestato l’azione militare statunitense.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/29/bergamo-scende-in-piazza-cuba-non-e-sola-yankee-go-home/947378/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Questura, il bilancio dei controlli sulle armi detenute",
+      "summary": "Secondo i dati riportati dalla stampa locale, nel 2026 la Questura ha effettuato 630 verifiche e ritirato 203 armi.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/30/bergamo-rafforzati-i-controlli-sui-detentori-di-armi-nel-2026-eseguite-630-verifiche-e-ritirate-203-armi/947422/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Verdellino, ordinanza sul protossido d’azoto",
+      "summary": "Il Comune ha disposto un divieto relativo al gas esilarante, con sanzioni riportate fino a 500 euro. Per l’ambito esatto vale il testo dell’ordinanza.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/30/verdellino-scatta-il-divieto-di-possesso-del-gas-esilarante-multe-fino-a-500-euro/947335/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Denunciata un’aggressione a un’infermiera in pronto soccorso",
+      "summary": "La cronaca locale riferisce dell’arresto di un uomo dopo una presunta aggressione a un’infermiera in servizio. I fatti sono da accertare.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/30/aggredisce-uninfermiera-al-pronto-soccorso-arrestato-59enne/947417/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "ASST Bergamo Est, bilancio degli organici",
+      "summary": "L'Azienda sociosanitaria territoriale di Bergamo Est conta 2.895 operatori, 242 in più rispetto al 2023. Tutte le strutture mediche hanno raggiunto almeno la dotazione minima prevista dai parametri dell'Agenzia nazionale per i servizi sanitari regionali; resta prioritario rafforzare il personale del pronto soccorso.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/la-salute/allasst-bg-est-242-dipendenti-dotazioni-minime-di-medici-centrate-o_4023896_11/"
+    },
     {
       "section": "Scienza, medicina e salute pubblica",
       "title": "Iride raggiunge 45 satelliti in orbita",
-      "summary": "Il 28 dicembre un vettore Vega C ha portato nello spazio sei nuovi satelliti italiani dal centro di Kourou, nella Guyana francese. I dispositivi radar contribuiranno al monitoraggio ambientale e alla valutazione dei rischi naturali. Il programma Iride prevede complessivamente 68 satelliti.",
+      "summary": "Il 28 dicembre un vettore Vega C ha lanciato da Kourou i primi sei satelliti radar Nimbus della costellazione italiana. Sono ora 45 i satelliti IRIDE in orbita; il programma ne prevede 68 distribuiti in sei costellazioni. Le applicazioni comprendono il monitoraggio ambientale e la valutazione dei rischi naturali.",
       "source": "ANSA",
       "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/lanciati-altri-sei-satelliti-della-costellazione-italiana-iride_cc2582c2-4add-4e95-9700-ff756386cd34.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Curiosity, record di durata sulla superficie di Marte",
+      "summary": "Il rover della NASA ha superato il precedente primato di permanenza operativa sulla superficie marziana.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/nuovo-record-per-curiosity-e-la-missione-piu-longeva-sulla-superficie-di-marte_46fe5c5f-cbe0-4ddc-a754-9e78018ba210.html"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Intelligenza artificiale, un sondaggio misura le aspettative degli italiani",
+      "summary": "Quasi quattro intervistati su dieci esprimono pessimismo sugli effetti sociali dell’IA, secondo la rilevazione riportata da ANSA.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/amp/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Roma EUR, bilancio di fine anno per Nuvola e PalaSport",
+      "summary": "EUR Spa comunica circa 1,7 milioni di presenze complessive nel 2026 nelle due strutture.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/eur-spa-chiude-un-2026-da-record-17-milioni-presenze-tra-nuvola-e-palasport_3053b16d-742b-4c65-a277-a0c26d6cfed9.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Bormio, Haaser vince il supergigante",
+      "summary": "Raphael Haaser ha vinto il supergigante di Bormio il 29 dicembre in un minuto, 27 secondi e 65 centesimi. Secondo lo svizzero Stefan Rogentin; terzi a pari merito Marco Odermatt e Lenz Hächler. Giovanni Franzoni è ottavo, Mattia Casse decimo.",
+      "source": "FISI",
+      "url": "https://www.fisi.org/franzoni-ottavo-e-mattia-casse-decimo-nel-superg-di-bormio-haaser-fa-il-bis-e-precede-gli-svizzderi/"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta, un anno di cambiamenti in panchina",
+      "summary": "Il bilancio di fine anno di BergamoNews ripercorre i cambi di guida tecnica e i loro effetti sulla squadra.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/30/atalanta-il-2026-e-stato-lanno-della-rivoluzione-tecnica-e-i-frutti-sono-ancora-tutti-da-raccogliere/947299/"
+    },
+    {
+      "section": "Sport",
+      "title": "Volley Bergamo, il derby con Brescia torna all’Arena",
+      "summary": "La sfida è annunciata alla ChorusLife Arena per il 22 gennaio. Consultare l’avviso per eventuali variazioni.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/28/choruslife-volley-bergamo-il-22-gennaio-il-derby-con-brescia-torna-allarena/947162/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Piazza Brembana, un anticipo di San Silvestro",
+      "summary": "La Pro Loco annuncia per stasera dalle 22:00, ora italiana, una serata con musica e brindisi.",
+      "source": "Pro Loco Piazza Brembana",
+      "url": "https://www.prolocopiazzabrembana.com/eventi/3154/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Seriate, spettacolo di San Silvestro al Gavazzeni",
+      "summary": "Il 31 dicembre alle 22 il Cineteatro Gavazzeni ospita Omar Fantini, Fabrizio Sironi e Marco Panzeri con uno spettacolo tratto dal programma radiofonico Belli Svegli. Prenotazione consigliata; disponibilità dei posti non verificata.",
+      "source": "Eppen – L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/seriate/el-futbol_308796/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Alta Valle Brembana, tre visite ai polittici a gennaio",
+      "summary": "Tre appuntamenti guidati: il 2 gennaio a Cusio per il polittico di Antonio Boselli, il 3 a Piazzatorre per quello di Agostino Facheris e il 5 a Piazza Brembana per Lattanzio da Rimini. Turni delle 14.30 e 15.30; contributo di 3 euro, gratuito fino a 14 anni.",
+      "source": "Terre dei Baschenis",
+      "url": "https://leterredeibaschenis.it/evento/arte-in-luce-visite-ai-polittici/"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Nuovo azionariato per il Polo Strategico Nazionale",
+      "summary": "La società che gestisce l'infrastruttura cloud per le amministrazioni pubbliche comunica il perfezionamento delle operazioni societarie: TIM possiede il 45 per cento, Leonardo il 35 e Poste Italiane il 20. Poste ha acquisito la quota di CDP Equity, Leonardo quella di Sogei. Prosegue la migrazione digitale degli enti.",
+      "source": "Polo Strategico Nazionale",
+      "url": "https://www.polostrategiconazionale.it/app/uploads/2026/12/CS-Nuovo-Assetto-Azionario-PSN-20261229.pdf#page=1"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Crisi aziendali, il bilancio del Ministero delle Imprese",
+      "summary": "Il ministero riferisce 50 accordi dall'inizio della legislatura, 22 nel 2026, e oltre 18.900 posti di lavoro tutelati. I tavoli di crisi sono scesi da 55 a 37; resta il monitoraggio degli accordi. Sono dati comunicati dal ministero, non una garanzia per tutte le vertenze ancora aperte.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Milano apre in lieve rialzo",
+      "summary": "Nel rilevamento delle 9.11 l'indice principale di Piazza Affari segnava un aumento dello 0,1 per cento a 51.633 punti. In evidenza Saipem e Stellantis. Dato d'apertura, non di fine seduta.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-in-avvio-a-01-bene-saipem-e-stellantis_57c6d167-0273-46a1-bd03-eb2e9b7137fd.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Legambiente censisce 350 eventi meteorologici estremi nel 2026",
+      "summary": "Il bilancio annuale dell'Osservatorio Città Clima di Legambiente censisce 350 episodi in Italia: il 31 per cento nelle regioni alpine e il 36,8 nei comuni costieri. Fra le regioni maggiormente interessate figurano Toscana, Lazio e Lombardia. Il censimento include anche 21 interruzioni del trasporto pubblico.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026.-roma-e-firenze_3c6a0a4a-df8d-4057-a1a8-32416d4b6487.html"
     }
   ]
 }
