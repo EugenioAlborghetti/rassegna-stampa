@@ -2,16 +2,212 @@
   "date": "2026-12-28",
   "day": "lunedì",
   "dateLabel": "Lunedì 28 dicembre 2026",
-  "updated": "ore 05:58",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:18",
+  "roman": "Santi Innocenti, martiri, festa, colore liturgico rosso. Prima lettura: 1Gv 1,5–2,2; Sal 123 (124); Vangelo: Mt 2,13–18. Fonte: Conferenza Episcopale Italiana.",
+  "franciscan": "Santi Innocenti, martiri, festa, rosso, Messa propria secondo l’Ordo francescano 2026–2027 per Francia e Belgio, pagina 13. Proprio locale bergamasco non verificato.",
   "items": [
     {
       "section": "In primo piano",
       "title": "Legge di bilancio, oggi la discussione al Senato",
-      "summary": "Il Senato ha convocato la seduta pubblica per le quindici di lunedì 28 dicembre. All'ordine del giorno figura il disegno di legge sul bilancio dello Stato per il 2027 e il triennio 2027-2029, già approvato dalla Camera. È previsto il voto finale con la presenza del numero legale. L'esito non è ancora noto.",
+      "summary": "Il Senato è convocato alle quindici per l’esame del bilancio dello Stato per il 2027 e il triennio 2027-2029. Dopo il via libera della Camera, la discussione generale in commissione è iniziata domenica. Il voto conclusivo è atteso martedì 29 dicembre. Il provvedimento non è ancora legge.",
       "source": "Senato della Repubblica",
       "url": "https://www.senato.it/service/PDF/PDFServer/DF/451165.pdf#page=1"
+    },
+    {
+      "section": "In primo piano",
+      "title": "Gli Stati Uniti annunciano un intervento militare contro Cuba",
+      "summary": "Donald Trump ha confermato un’operazione statunitense contro Cuba, sostenendo che fossero state colpite strutture militari. Il risultato dichiarato da Washington non è verificato in modo indipendente. Il ministro degli Esteri italiano Antonio Tajani segue la situazione con l’unità di crisi e auspica che non vi siano ulteriori azioni belliche.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/amp/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Bergamo, Diego Castelli racconta le relazioni nate online",
+      "summary": "Un’intervista accompagna la pubblicazione dedicata agli incontri online. Castelli mette al centro le persone, le loro aspettative e le paure che emergono nell’uso delle app.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/28/diego-castelli-racconta-il-dating-online-dietro-uno-schermo-ci-sono-sempre-persone-con-desideri-e-paure/946928/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Distributori bergamaschi, il quadro dei prezzi di fine anno",
+      "summary": "Renato Mora riferisce che il gasolio costa circa cinquanta centesimi al litro in più rispetto allo scorso Natale. Secondo l’intervistato il mercato si sta stabilizzando dopo i forti rincari.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/28/carburanti-a-bergamo-troppi-distributori-e-il-gasolio-costa-50-centesimi-in-piu-rispetto-a-natale-2025/947045/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Orobie, affluenza agli impianti nel fine settimana",
+      "summary": "Sono entrate in attività Piazzatorre Torcola Soliva e la Conca dell’Alben. Il comprensorio Valtorta–Piani di Bobbio ha riportato circa seimila primi ingressi domenica.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/sci-stazioni-tutte-aperte-boom-anche-di-skialper-ma-rischio-valanghe-alto-o_4023296_11/"
+    },
+    {
+      "section": "Lombardia",
+      "title": "A Milano il costo dell’affitto in centro secondo RE/MAX",
+      "summary": "Nel rapporto di RE/MAX Europe sul primo semestre 2026, ripreso oggi da Sky TG24, il canone medio di un appartamento con una camera da letto in centro a Milano equivale al 78 per cento dello stipendio netto mensile medio individuale. È un confronto statistico, non il prezzo di ogni singolo contratto o quartiere.",
+      "source": "RE/MAX Italia",
+      "url": "https://www.remax.it/blog/affitti-europa-milano-canone-78-percento-stipendio"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Crans-Montana, le famiglie italiane non parteciperanno alla cerimonia del Vallese",
+      "summary": "Secondo quanto riferito dall’agenzia, le famiglie italiane di vittime e feriti non saranno alla commemorazione del 1º gennaio a Grône. È previsto anche un momento di raccoglimento davanti al locale.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-famiglie-dei-sopravvissuti-al-rogo-di-crans-montana-anniversario-insieme-ma-lontani-dai_4e60372a-51d2-4895-8894-8be4392af1f3.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Saldi invernali, le riserve del Codacons",
+      "summary": "L’associazione teme un avvio debole dei saldi: indica l’inflazione e il peso delle promozioni online tra le possibili cause. È una valutazione, non un bilancio delle vendite.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Enti locali, migliorano riscossioni ed equilibri finanziari",
+      "summary": "La relazione al Parlamento della Corte dei conti, riportata dall’ANSA, segnala per il 2023-2025 un aumento degli investimenti e della capacità di riscossione. I comuni con equilibrio complessivo negativo sono scesi da 551 a 397. La quota riscossa nell’anno è passata dal 73,1 al 76,8 per cento.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/corte-conti-nel-2023-25-migliorati-equilibri-finanziari-enti-locali_e662d1f4-d89f-45f5-8f44-6c44a193a2ef.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "Prysmian sigla un accordo per la fibra ottica di TKH",
+      "summary": "L’azienda italiana ha annunciato l’accordo per acquisire le attività di fibra ottica del gruppo olandese TKH. Il valore d’impresa è di 225 milioni di euro. Il perfezionamento è atteso nella prima metà del 2027 ed è subordinato alle autorizzazioni e alle altre condizioni previste. Il prezzo definitivo sarà calcolato al momento della chiusura.",
+      "source": "Prysmian",
+      "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Ucraina, nuovi attacchi e negoziati ancora in stallo",
+      "summary": "Il governatore ad interim della regione di Zaporizhzhia ha comunicato che gli attacchi russi hanno provocato tre morti e danni a diverse abitazioni. I soccorritori sono al lavoro. Il ministro degli Esteri russo Sergey Lavrov ha ribadito il rifiuto della proposta di cessate il fuoco permanente.",
+      "source": "Italpress",
+      "url": "https://www.italpress.com/guerra-ucraina-russia-notizie-aggiornamenti-oggi-28-dicembre-2026/"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Bangladesh, Hasina dice di essere stata fermata alla frontiera",
+      "summary": "L’ex premier, in esilio in India, ha riferito di essere stata fermata al confine del Bangladesh. Il figlio ha poi dichiarato a Reuters che ritiene improbabile un nuovo tentativo prima di un cambio di governo. Si tratta di due dichiarazioni, non di una data certa per il rientro.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Libano, ucciso un comandante di Hezbollah",
+      "summary": "Un raid israeliano in Libano ha ucciso un comandante noto come Abu Issa. Hezbollah ha annunciato che l’episodio avrà ripercussioni; si tratta della posizione del gruppo.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Crollo a Leverkusen, soccorsi in corso",
+      "summary": "Secondo Reuters, che cita l’emittente WDR e il ministro dell’Interno regionale, il crollo di un condominio nella città tedesca ha causato almeno un morto e quattro feriti. Altri residenti risultano dispersi. Le cause dell’esplosione e il numero delle persone presenti sono ancora da accertare.",
+      "source": "Reuters via Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/block-of-flats-collapses-in-germany-11-missing"
+    },
+    {
+      "section": "Europa e Unione europea",
+      "title": "Serbia, Saičić in vantaggio schiacciante alle presidenziali",
+      "summary": "Le prime proiezioni degli osservatori indipendenti attribuiscono al candidato della Lista Studentesca, Radomir Saičić, l’83,7 per cento dei voti. ANSA riferisce un’affluenza del 33,2 per cento. L’ex presidente Aleksandar Vučić e il suo partito avevano annunciato il boicottaggio della consultazione.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Seconda passeggiata spaziale sulla Stazione Spaziale Internazionale",
+      "summary": "Un video documenta la seconda attività extraveicolare degli astronauti della NASA all’esterno della Stazione Spaziale Internazionale.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/videogallery/short_video/2026/12/27/seconda-passeggiata-spaziale-per-gli-astronauti-della-nasa-a-bordo-delliss_11ea447d-c022-4595-a7a4-1a0dcf9c48e8.html"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Matera prepara la ministeriale ESA del 2028",
+      "summary": "Il ministro Adolfo Urso è atteso oggi alla Casa delle Tecnologie Emergenti per un incontro di preparazione alla Conferenza ministeriale dell’Agenzia spaziale europea.",
+      "source": "Ufficio stampa Basilicata",
+      "url": "https://ufficiostampabasilicata.it/2026/12/27/matera-visita-del-ministro-urso-per-confronto-sulla-conferenza-esa-2028/"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Stati Uniti, Trump annuncia che non firmerà la misura sui chip",
+      "summary": "Il presidente ha detto che non firmerà il provvedimento del Congresso sui controlli alle esportazioni di semiconduttori, precisando che non intende bloccarne l’entrata in vigore.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Ultimi giorni dell’anno: nebbie in pianura prima del peggioramento",
+      "summary": "La previsione indica tempo in prevalenza stabile lunedì e martedì, ma con nebbie anche fitte in Pianura Padana. Un cambiamento delle condizioni è atteso nella seconda parte della settimana.",
+      "source": "Meteo.it",
+      "url": "https://www.meteo.it/notizie/meteo-28-29-dicembre-con-alta-pressione-stabilita-e-nebbie-2057d805"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Cinema, un anno senza Brigitte Bardot",
+      "summary": "A un anno dalla scomparsa, l’agenzia ripercorre la carriera dell’attrice francese e il ruolo che ebbe nell’immaginario cinematografico del Novecento.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/28/un-anno-fa-moriva-brigitte-bardot-icona-di-unepoca_59d1bd6e-aeb4-4005-b35c-7a3250f33138.html"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Roberto Vecchioni annuncia il tour teatrale del 2027",
+      "summary": "Il tour «Ancora Sogni…» partirà il 18 marzo dal Teatro Storchi di Modena. Il progetto alterna canzoni e narrazione.",
+      "source": "Sky TG24",
+      "url": "https://tg24.sky.it/spettacolo/musica/2026/12/27/roberto-vecchioni-tour-teatro"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta, riprendono gli allenamenti a Zingonia",
+      "summary": "Dopo cinque giorni di riposo è prevista oggi la ripresa a porte chiuse. La prima sfida del 2027 sarà la trasferta contro l’Udinese del 3 gennaio.",
+      "source": "Il Giorno",
+      "url": "https://www.ilgiorno.it/bergamo/sport/atalanta/rientro-raspadori-atalanta-ca79d4d7"
+    },
+    {
+      "section": "Sport",
+      "title": "Bormio, sulla Stelvio la discesa di Coppa del Mondo",
+      "summary": "Il programma della Coppa del Mondo prevede la discesa libera maschile alle undici e trenta sulla pista Stelvio. Martedì 29 è previsto il supergigante. Si tratta di appuntamenti programmati, non di risultati.",
+      "source": "Bormio Turismo",
+      "url": "https://www.bormio.eu/it/eventi/experience/fis-ski-world-cup-discesa-libera-maschile-stelvio-olympic-ski-center-bormio"
+    },
+    {
+      "section": "Sport",
+      "title": "Esibizione di Riad, Musetti supera Medvedev",
+      "summary": "Lorenzo Musetti ha vinto per 7-5, 6-3 al Six Kings Slam. Il risultato gli vale la semifinale contro Carlos Alcaraz nel torneo di esibizione.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html"
+    },
+    {
+      "section": "Sport",
+      "title": "Il Benetton vince anche il derby di ritorno contro le Zebre",
+      "summary": "Domenica a Treviso il Benetton Rugby ha battuto le Zebre Parma per 31 a 14 nello United Rugby Championship. Dopo il 14 a 7 dell’intervallo, la squadra di casa ha allungato nella ripresa, ottenendo anche il punto di bonus offensivo.",
+      "source": "Federazione Italiana Rugby",
+      "url": "https://www.federugby.it/benetton-rugby-domina-la-ripresa-anche-il-secondo-derby-italiano-e-dei-leoni/"
+    },
+    {
+      "section": "Sport",
+      "title": "Rugby inglese, Exeter supera i Saracens di un punto",
+      "summary": "Gli Exeter Chiefs hanno chiuso il 2026 con una vittoria per 20 a 19. Il calcio piazzato di Henry Slade nel finale ha deciso la partita. Immanuel Feyi-Waboso ha segnato una meta al rientro dall’infortunio.",
+      "source": "Saracens",
+      "url": "https://saracens.com/match-report-exeter-chiefs-20-19-saracens-men/"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Gas naturale in rialzo ad Amsterdam",
+      "summary": "Nelle prime contrattazioni i contratti per gennaio sul mercato TTF sono saliti dell’1,4 per cento, raggiungendo 64,75 euro per megawattora. ANSA collega il movimento alle notizie da Cuba. È una rilevazione di seduta, non il prezzo di chiusura.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Al Donizetti Studio apre «With the Beatles»",
+      "summary": "L’inaugurazione è prevista alle 18:00. La mostra, fino al 10 gennaio, riunisce dischi, fotografie, autografi e altri materiali del collezionismo dedicato al gruppo.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/cultura-e-spettacoli/bergamo-i-beatles-in-mostra-al-donizetti-dischi-fotografie-e-rarita-o_4017446_11/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Alla GAMeC visite e laboratori senza prenotazione",
+      "summary": "Oggi e domani il museo propone itinerari e laboratori senza prenotazione, dalle dieci alle dodici e trenta e dalle quindici alle diciassette e trenta. Le attività sono gratuite, con ingresso secondo le tariffe della propria categoria. La pagina del programma indica anche il 30 dicembre, ma il museo segnala la chiusura per quella data.",
+      "source": "GAMeC",
+      "url": "https://www.gamec.it/porte-aperte-al-contemporaneo/"
     }
   ]
 }
