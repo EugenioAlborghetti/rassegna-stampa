@@ -2,9 +2,9 @@
   "date": "2027-01-01",
   "day": "venerdì",
   "dateLabel": "Venerdì 1 gennaio 2027",
-  "updated": "ore 06:02",
-  "roman": "Da verificare",
-  "franciscan": "Da verificare",
+  "updated": "ore 10:23",
+  "roman": "Maria Santissima Madre di Dio, solennità. Colore liturgico: bianco. Prima lettura: Numeri 6,22–27; Salmo 66 (67); seconda lettura: Galati 4,4–7; Vangelo: Luca 2,16–21.",
+  "franciscan": "Maria Santissima Madre di Dio, solennità nell’Ottava di Natale (bianco), secondo l’Ordo francescano francofono. Proprio locale bergamasco non verificato.",
   "items": [
     {
       "section": "In primo piano",
@@ -12,6 +12,202 @@
       "summary": "A Montataire, nel dipartimento dell’Oise, un’esplosione durante un falò di San Silvestro ha provocato circa venti feriti, sei dei quali in condizioni gravi, secondo il bilancio provvisorio della prefettura. Sono intervenuti vigili del fuoco, polizia e soccorritori sanitari. Le cause non sono ancora accertate.",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Mattarella: la speranza parte dal senso di umanità",
+      "summary": "Nel suo dodicesimo messaggio di fine anno il Presidente della Repubblica Sergio Mattarella ha richiamato il legame tra pace e libertà, l’importanza della solidarietà e la responsabilità nell’uso dell’intelligenza artificiale. Ha invitato i giovani a coltivare creatività e pensiero critico e ricordato chi è in difficoltà e chi ha sofferto nella tragedia di Crans-Montana.",
+      "source": "Quirinale",
+      "url": "https://www.quirinale.it/it/discorso/messaggio-fine-anno-presidente-repubblica-sergio-mattarella-26"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "La legge di bilancio 2027 entra in vigore",
+      "summary": "La legge n. 242 del 30 dicembre, con il bilancio 2027 e il quadro pluriennale 2027–2029, è stata pubblicata nel supplemento ordinario n. 48. La data generale di entrata in vigore è il 1° gennaio. Le singole disposizioni possono prevedere decorrenze differenti.",
+      "source": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00262&atto.dataPubblicazioneGazzetta=2026-12-30&elenco30giorni=false"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Milleproroghe, pubblicato il decreto sui termini normativi",
+      "summary": "Il decreto-legge n. 244 è stato pubblicato nella Gazzetta Ufficiale del 31 dicembre e ha effetto dal 1° gennaio. Le decorrenze delle singole proroghe vanno lette nel testo.",
+      "source": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00265&atto.dataPubblicazioneGazzetta=2026-12-31&elenco30giorni=false"
+    },
+    {
+      "section": "Italia - Politica e istituzioni",
+      "title": "Ucraina, in vigore il decreto italiano su forniture e assistenza",
+      "summary": "Il decreto-legge n. 245 proroga termini relativi alla cessione di mezzi ed equipaggiamenti e contiene misure di assistenza sanitaria per le persone sfollate dall’Ucraina.",
+      "source": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00264&atto.dataPubblicazioneGazzetta=2026-12-31&elenco30giorni=false"
+    },
+    {
+      "section": "Italia - Cronaca e giustizia",
+      "title": "Napoli e provincia, 56 feriti nella notte di Capodanno",
+      "summary": "Secondo la Questura, nel Napoletano si contano 56 feriti: 21 in città, 35 in provincia, fra cui undici minorenni. Il bilancio riguarda Napoli e provincia, non tutta Italia.",
+      "source": "DIRE",
+      "url": "https://www.dire.it/01-01-2027/1304383-a-napoli-56-feriti-per-i-botti-di-capodanno-ricoverata-una-18enne-con-ustioni-ragazzina-di-12-anni-ferita-da-proiettile-vagante/"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Ucraina e Russia, scambio di prigionieri a San Silvestro",
+      "summary": "La nuova fase dello scambio ha riguardato 350 prigionieri per parte. La tregua di Capodanno è temporanea e non equivale a un cessate il fuoco duraturo. Le due parti si accusano reciprocamente di violazioni.",
+      "source": "RaiNews",
+      "url": "https://www.rainews.it/maratona/2026/12/e-entrata-in-vigore-la-tregua-di-48-ore-per-capodanno-e0ce3d44-98b7-48a4-8b8f-9409cae28fb0.html"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Agli Stati Uniti la presidenza del G7 nel 2027",
+      "summary": "Gli Stati Uniti assumono dal 1° gennaio la presidenza annuale del gruppo: il paese di turno coordina l’agenda e gli incontri.",
+      "source": "Sky TG24",
+      "url": "https://tg24.sky.it/mondo/2027/01/01/g7-2027-usa-presidenza"
+    },
+    {
+      "section": "Mondo e geopolitica",
+      "title": "Crans-Montana, un anno dopo la tragedia del Constellation",
+      "summary": "In Vallese si tengono appuntamenti di ricordo e raccoglimento. Il programma della località distingue le commemorazioni e ne indica le sedi.",
+      "source": "Crans-Montana Tourisme",
+      "url": "https://www.crans-montana.ch/it/?idcmt=Partenaire_news_c0afc4c63820d7fc68e900ac6c7bc7cf"
+    },
+    {
+      "section": "Mercati e finanza",
+      "title": "Greggio e gas in rialzo nell’ultima giornata del 2026",
+      "summary": "ANSA ha riportato un rialzo delle quotazioni del petrolio e del gas il 31 dicembre, dopo le notizie di incidenti marittimi diffuse dall’Iran nell’area di Hormuz. I prezzi si riferiscono alla seduta di San Silvestro.",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html"
+    },
+    {
+      "section": "Economia, lavoro, imprese, fisco e pensioni",
+      "title": "INPS, consultabile il cedolino di gennaio",
+      "summary": "Il cedolino di gennaio si può consultare sul sito INPS. L’avviso del 18 dicembre indicava valuta il 4 gennaio per Poste e il 5 per le banche, con riserva di eventuali modifiche introdotte dalla manovra.",
+      "source": "INPS",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Bergamo saluta il 2027 fra piazzale Alpini e Città Alta",
+      "summary": "In città il nuovo anno è stato accolto con la festa musicale al NXT e il ritrovo sulle mura. Nei paesi della provincia si sono tenuti anche brindisi e fiaccolate. Dal palco è stato osservato un minuto di raccoglimento per ricordare le vittime di Crans-Montana.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/musica-fuochi-e-brindisi-bergamo-si-colora-di-luci-e-da-il-benvenuto-al-2027-o_4025211_11/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Bergamo, il messaggio di fine anno della sindaca Carnevali",
+      "summary": "Nel bilancio di fine anno Elena Carnevali ha richiamato investimenti e progetti del 2026 e indicato fra le priorità del 2027 la vicinanza ai cittadini.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/2026/12/31/gli-auguri-della-sindaca-di-bergamo-elena-carnevali-per-la-fine-del-2026-e-linizio-del-2027/947492/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Bergamo, beni di prima necessità per la mensa dei Cappuccini",
+      "summary": "La Questura ha rinnovato la donazione natalizia alla mensa dei Frati Minori Cappuccini, a sostegno delle persone che si rivolgono al servizio.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/bergamo-citta/dono-di-fine-anno-la-polizia-di-stato-al-fianco-della-mensa-dei-frati-cappuccin-o_4025200_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Rota d’Imagna, un aiuto fra compaesani tiene aperto l’alimentari",
+      "summary": "Un gruppo di persone del paese si è impegnato a coprire l’affitto del negozio Mazzucco per il 2027. Il sostegno è privato e non passa dal bilancio comunale.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/valle-imagna/chiudiamo-anzi-no-a-rota-dimagna-salvo-lultimo-negozio-del-centro-o_4025144_11/"
+    },
+    {
+      "section": "Provincia di Bergamo",
+      "title": "Orobie, nuova neve fra il 30 e il 31 dicembre",
+      "summary": "I fiocchi sono scesi localmente fino a circa 750–800 metri. Nella mattinata di San Silvestro alcune stazioni ARPA in quota indicavano nuovi accumuli fra 22 e 27 centimetri.",
+      "source": "L’Eco di Bergamo",
+      "url": "https://www.ecodibergamo.it/stories/premium/valle-brembana/fiocchi-sopra-gli-80-metri-sulle-orobie-la-magia-della-neve-a-capodanno-foto-o_4025170_11/"
+    },
+    {
+      "section": "Bergamo città",
+      "title": "Cattedrale, la Messa per la pace con il vescovo",
+      "summary": "La Diocesi indica la celebrazione del 1° gennaio alle 18:00 in Cattedrale, presieduta dal vescovo Francesco Beschi.",
+      "source": "Diocesi di Bergamo",
+      "url": "https://diocesibg.it/celebrazioni-presiedute-dal-vescovo-francesco-durante-le-festivita-natalizie-2/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Capodanno al Teatro Sociale con l’Orchestra Filarmonica Italiana",
+      "summary": "Il concerto del 1° gennaio è in programma alle 11:00 in Città Alta. Sul podio Giacomo Pomati, con un programma che comprende musica della famiglia Strauss.",
+      "source": "Teatro Donizetti",
+      "url": "https://www.teatrodonizetti.it/evento/concerto-di-capodanno/2027-01-01/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Livio Gianola in concerto a Bergamo",
+      "summary": "Alle 21:00 nella chiesa dei Santi Bartolomeo e Stefano è in programma il concerto di Capodanno della Pro Loco. Ingresso gratuito con prenotazione obbligatoria fino a esaurimento posti.",
+      "source": "BergamoNews",
+      "url": "https://www.bergamonews.it/evento/concerto-di-capodanno-alla-chiesa-dei-santi-bartolomeo-e-stefano-2/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Albegno, Giovanna Baviera apre il nuovo anno",
+      "summary": "Il Comune di Treviolo promuove un concerto della violista e cantante Giovanna Baviera, in programma il 1° gennaio al teatro di Albegno.",
+      "source": "L’Eco di Bergamo / Eppen",
+      "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviolo/concerto-di-capodanno-2027_308759/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Giochi in Fiera riparte sabato 2 gennaio",
+      "summary": "La manifestazione per bambini e famiglie riapre alla Fiera di Bergamo dal 2 al 5 gennaio, dalle 10:00 alle 18:30, con gonfiabili e laboratori per più fasce d’età.",
+      "source": "Promoberg",
+      "url": "https://www.bergamofiera.it/2026/12/27/giochi-in-fiera-al-via-nove-giorni-di-divertimento-alla-fiera-di-bergamo/"
+    },
+    {
+      "section": "Agenda della giornata",
+      "title": "Carmen al Donizetti il 2 gennaio",
+      "summary": "Il Balletto di Milano porta al Teatro Donizetti la propria versione di Carmen, sabato 2 gennaio. L’orario e la biglietteria sono indicati sul sito del teatro.",
+      "source": "Teatro Donizetti",
+      "url": "https://www.teatrodonizetti.it/evento/carmen/2027-01-02/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Il mondo dei Beatles in mostra al Donizetti Studio",
+      "summary": "L’esposizione With the Beatles riunisce oggetti e testimonianze sul gruppo di Liverpool. È annunciata fino al 10 gennaio; consultare il teatro per gli orari dei singoli giorni.",
+      "source": "Teatro Donizetti",
+      "url": "https://www.teatrodonizetti.it/en/with-the-beatles-the-exhibition-at-the-donizetti-studio/"
+    },
+    {
+      "section": "Cultura, libri, spettacolo e società",
+      "title": "Una notte a Betlemme al Museo Bernareggi",
+      "summary": "La Fondazione Bernareggi propone una mostra dedicata alla Natività. L’esposizione prosegue fino al 7 febbraio, secondo il calendario della fondazione.",
+      "source": "Fondazione Adriano Bernareggi",
+      "url": "https://fondazionebernareggi.it/evento/una-notte-a-betlemme-2/"
+    },
+    {
+      "section": "Sport",
+      "title": "Volley Bergamo, a Milano il giorno dell’Epifania",
+      "summary": "La squadra bergamasca affronta Numia Vero Volley Milano mercoledì 6 gennaio alle 18:00 all’Allianz Cloud. Il 10 gennaio è in programma la partita in casa contro Omag Consolini.",
+      "source": "Volley Bergamo 1991",
+      "url": "https://www.volleybergamo1991.it/stagione/calendario-gare/"
+    },
+    {
+      "section": "Sport",
+      "title": "Atalanta–Roma di ritorno, appuntamento il 15 gennaio",
+      "summary": "La programmazione ufficiale del club indica Atalanta–Roma venerdì 15 gennaio alle 20:45 e Bologna–Atalanta venerdì 22 gennaio allo stesso orario.",
+      "source": "Atalanta",
+      "url": "https://www.atalanta.it/news/serie-a-enilive-2026-27-date-e-orari-delle-partite-con-roma-e-bologna"
+    },
+    {
+      "section": "Ambiente, clima, energia e trasporti",
+      "title": "Da domani lavori ferroviari fra Bergamo, Seriate e Verdello",
+      "summary": "Rete Ferroviaria Italiana annuncia la sospensione della circolazione dei treni fra Bergamo e Seriate e fra Bergamo e Verdello dal 2 al 6 gennaio inclusi, per lavori al nodo ferroviario di Bergamo. Una seconda interruzione fra Bergamo e Seriate è prevista dal 6 al 9 febbraio. Verificare su Trenord i collegamenti sostitutivi e gli orari.",
+      "source": "Rete Ferroviaria Italiana",
+      "url": "https://www.rfi.it/content/dam/rfi/news-e-media/comunicati-stampa/2026/pdf/CS_RFI_20261223_LINEA_BERGAMO_BRESCIA_MODIFICHE_PROGRAMMA_CIRCOLAZIONE_LAVORI_POTENZIAMENTO_INFRASTRUTTURALE.pdf#page=1"
+    },
+    {
+      "section": "Scienza, medicina e salute pubblica",
+      "title": "Un minuscolo oscillatore si avvicina al regime quantistico",
+      "summary": "Una ricerca pubblicata il 7 dicembre su Nature Physics, ripresa il 31 dicembre nelle notizie scientifiche, descrive un oscillatore meccanico di 50 nanogrammi. La misura ottica ha ridotto l’incertezza del movimento fino a sfiorare il limite quantistico, senza raggiungere completamente il regime cercato. Il risultato apre la strada a nuovi esperimenti sui confini fra fisica classica e quantistica.",
+      "source": "Nature Physics",
+      "url": "https://www.nature.com/articles/s41567-026-03537-4?error=cookies_not_supported"
+    },
+    {
+      "section": "Tecnologia, intelligenza artificiale, digitale e cybersecurity",
+      "title": "Starliner, preparativi per la missione di verifica senza equipaggio",
+      "summary": "L’Agenzia spaziale statunitense ha comunicato l’avvio delle attività di rifornimento del veicolo Starliner. Il lancio è previsto non prima del 19 gennaio. La missione di valutazione tecnica servirà a raccogliere dati sulle modifiche introdotte dopo il precedente volo e sulla futura certificazione del veicolo.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
     }
   ]
 }
